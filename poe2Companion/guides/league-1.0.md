@@ -1,53 +1,75 @@
 # PoE2 1.0 + Conquerors of Wraeclast
 
-> Pre-launch notes, researched **2026-11-11** (a month before launch). Patch notes are expected ~a week before launch: **refresh this file then.** Anything marked (?) is from pre-launch coverage.
+> Refreshed **2026-12-10** (launch eve) from the **official 1.0.0 patch notes (7 Dec, + 8 Dec updates)**, GGG's ascendancy reveals (Assassin, Infiltrator, Master-at-Arms on 10 Dec) and post-notes tier lists. Starter picks for the player: [`starter-picks-1.0.md`](starter-picks-1.0.md).
 
-## What's coming (11 Dec 2026, PST)
-- **PoE2 leaves Early Access** → version **1.0**, goes **free-to-play** (Steam).
-- **Two new classes:**
-  - **Shadow**: daggers, **traps**, **stealth**, shadow clones that fight with you. Ascendancies: _unknown_ (not named yet in what I found).
-  - **Duelist**: **swords** and **stances**. Ascendancies: **Knight**, **Master-at-Arms** (?).
-- **Two new acts (5 and 6)**: completes the 6-act campaign. ~24 new areas, 18 unique bosses, 20+ Champion Rare encounters.
-- **New league: Conquerors of Wraeclast**: siege/strategy theme. Recruit troops, build up and siege castles, delegate Atlas progression to your own commanders. Castle treasuries drop a new crafting material that can **reforge gear** (?). Story hook: stop the **Blood Lord** from awakening (?).
-- **Endgame / Atlas overhaul** + a broad **balance pass**.
-- Launch hour: not announced yet (some sites guess 20:00 GMT).
-- Don't mix it up with **PoE1's expansion on 13 Nov 2026**: different game.
+## Launch
+- **11 Dec 2026, 11:00 PST** (= 19:00 UTC). Realms close **10 Dec 23:00 PST** (07:00 UTC on 11 Dec) for the patch.
+- Install ~**150 GB**. Free-to-play on PC, PS5, Xbox.
+- Leagues: Conquerors of Wraeclast (SC trade), Hardcore, SSF. Early Access leagues are closed to new characters.
+- Every old character gets a free passive refund. Interludes are gone (6 acts).
 
-## Starter-build shortlist (pre-patch-notes, will change!)
-Early-Access-based rankings mention:
-- **Disciple of Varashta (Djinn minions)**: easy, comfy summoner.
-- **Martial Artist (Hollow Form Whirling Assault)**: called the best melee starter.
-- **Gemling Legionnaire (Twister)**.
-- **Oracle (Grim Pillars spell totem)**: easy.
-- Also strong last league: Spirit Walker, Titan, Deadeye.
-- **New classes (Shadow, Duelist)**: no reliable data until patch notes + launch. Fun to try, riskier as a first character.
+## Classes & ascendancies in 1.0 (10 classes, 27 ascendancies)
+| Class | Ascendancies |
+|---|---|
+| Warrior | Titan, Warbringer, Smith of Kitava |
+| Sorceress | Stormweaver, Chronomancer, Disciple of Varashta |
+| Ranger | Deadeye, Pathfinder |
+| Huntress | Amazon, Ritualist, Spirit Walker |
+| Monk | Invoker, Acolyte of Chayula, Martial Artist |
+| Mercenary | Witchhunter, Gemling Legionnaire, Tactician |
+| Witch | Infernalist, Blood Mage, Lich |
+| Druid | Oracle, Shaman |
+| **Shadow (new)** | **Assassin, Infiltrator** |
+| **Duelist (new)** | **Knight, Master-at-Arms** |
 
-👉 Final pick: after patch notes, based on the player's preference (see `../journal/overview.md`).
+### Shadow (daggers, traps, Stealth, Shades)
+- **Stealth:** Shroud (starting skill) dashes you into Stealth and leaves a **Shade** that Blinds. Monsters show a red detection cone. Any dagger attack from Stealth = **Ambush** (dash + backstab). Cooldowns pause in Stealth. A kill resets Shroud.
+- **Darkness:** fills the Rage bar from the other side (can't use both); spent on leaving Stealth for bonus damage. **Eclipse** (Glory skill): every attack is a stealth strike while Darkness lasts.
+- **Traps** are a weapon type (grant Shrapnel Trap) and deal **attack** damage. Each trap has its own cooldown, shared cap (5 out). Traps thrown in Stealth wait until Stealth breaks; entering Stealth refunds a use. **Mines are gone.**
+- **Impale** reworked: stacks much higher, upgraded Impales explode when extracted (poisoned → physical nova; Electrified → lightning + execute; Spectral → chaos).
+- Gem tiers (uncut level): I Shroud, Freezing Trap, Ethereal Knives, Viper Strike · III Blade of Night, Concussive Trap, Pestilent Volley · V Fire Trap, Shadow Assault, Whispers of the Damned · VII Shadow Extraction, Whirling Blades, Poison Trap · IX Electrocution Trap, Detonate, Duplicity · XI Null Trap, Contingency Plan, Blade Vortex · XIII Cluster Trap, Eclipse.
+- Spirit gems: Plague Bearer (now a stored-poison nova, Necrotic Poison), Trail of Caltrops.
+- New keystone **Embrace the Night**: Spirit replaced by Nightguard (damage taken draws from it first).
+- **Assassin:** Reaper's Touch (after Rare/Unique kills, normals die in one hit; 15% more dmg vs Uniques), Soul Collector killstreak milestones, **Lethal Venom** (poison 30% faster, no stacking of normal poison, 20% chance to come back as 20 s Necrotic Poison; wants Fast Rot-style tech), Into the Shadows (Deflect all hits in Stealth), Bloodstalker (prey heals 15% life on kill + chaining dagger), Dark Fortune (Darkness regen + Shadowcloak = phys mitigation), **Prospero's Blade** (bosses drop **Prospero's Coins**, equip 2), Marked for Death. Final skill **Nightmare** (lvl 90 dagger, turns Shades into demons).
+- **Infiltrator:** **Expert Planning** (30% CDR + 1 extra cooldown use), Stolen Sight (Blind → enemies crit less, you get 20% more accuracy/evasion, 30% inc crit), Perfect Crime / Scapegoat (Shade on hit, nearest Shade takes 20% of hit damage), Leave No Trace (fire skills = Detonators). Heist targets: **Maligaro's Workshop** (Spectral Impales → chaos + Neurotoxin immobilise), **Lord's Labyrinth** (Dart Traps when a hazard fires), **Cadigan's Forge** (Runic Ward + Runic skill). Grand Heist: Maligaro's Extraction / **Izaro's Prototype** (totem that re-arms and fires your hazards) / Cadigan's Sentry.
+
+### Duelist (swords, Stances)
+- **Stances:** Ready (channel to hold; empowers sword skills) → **Blood** (parry to enter; hits Bleed) or **Sand** (Heavy Stun to enter; sand disks).
+- Skills: Bloodied Blade (start), Sand Scour, Haemorrhage, Perforate, **Cyclone** (2 swords or 2H), Earthrend, Worldcutter, Rending Dash, Intimidate, Charged Slash, Blade Plunge, Engage, Eviscerate, Rain of Steel, Skewer…
+- **Knight:** Squire companion you gear (any melee gem), Bannerlord standards (pick a culture), Liberator's Chariot charge, Honourbound/Valour, Lead the Crusade (pick: single-target or surrounded), block + Guard.
+- **Master-at-Arms** (revealed 10 Dec, playable at launch): nearly all pick-one choices. **Lessons in War** (throw your weapon as a fire / cold / lightning hazard; changes 4 notables), **Traditions of Combat** (Vaal / Maraketh / Karui artefacts), **Formative Years** (Blades of the Blackguard / Blood of the Arena / Sand of the Dunes), a Defensive Style (Rage life-loss prevention / overflowing leech / Deflect + Frenzy), **Manifold Master** (extra weapon set + free Weapon Masteries). No build guides yet.
+
+### Other big 1.0 changes (relevant to the player)
+- **Crit chance is gone from the tree**; daggers have the highest base crit; practical cap ~60% (creator reports).
+- **Staves/wands/foci nerfed:** wand +all spell levels max +3 (was +4); spell-damage prefixes become smaller "more damage" mods. 2H martial weapons now ~1.3× a 1H (was 1.4×).
+- **Poison lasts 4 s** (was 2). **Necrotic Poison** stacks on top of normal poison, effectively unlimited.
+- **Decay:** new chaos debuff from Contagion / Essence Drain / Profane Ritual; **Soul Extraction** (and Soul Rend on the new Rending Staff) consumes it for burst. **Essence Drain** scales harder late (lvl 20 454.8 dps, lvl 30 2368). **Contagion** now spreads each Poison to only one enemy.
+- **Infernalist** reworked: Demon Magus (casts socketed spells), up to 3 hounds, Covenant skills (Beidat / Ghorr / K'Tash). Beidat nodes reserve 33% life.
+- **Disciple of Varashta:** Djinn hurt by the Muster / Archon of Undeath changes (per tier-list creators).
+- **Twister, Grim Pillars, Ice Shot (shards fixed at 7)** nerfed. Warbringer, Pathfinder Concoctions buffed.
+- Melee lost fixed attack times; more skills let you move while attacking. Supports rebalanced; elemental Penetration merged into one gem.
+- Death summary screen after you die (damage by type, attacker, time).
+
+## League: Conquerors of Wraeclast
+- **Campaign:** 70+ points of interest to recruit troops, 20+ battles (up to 1,000 v 1,000). You place troops in rows and fight at the front; kill their strongest units. Every battle boss drops a Treasury key.
+- **Endgame:** build a **stronghold** for one of 3 factions (Karui / Ezomyte / Maraketh), 20+ buildings each. Up to **3 commanders** run maps for you with troops + Waystones (like Settlers shipping).
+- **Faction war:** 100+ castles on the Atlas. Holding one = item rarity bonus + special maps; harder to take each extra castle.
+- **Reforging:** treasury materials replace a mod you choose with a random **fractured** mod (Scarlet Hide = armour/belt, Crimson Iron = weapon/quiver, Vermilion Gold = jewellery; Bloodvials for suffixes). One reforge per item.
+- League pinnacle boss: **Severa**, vampire lord (endgame storyline "The Blood Lord's Promise").
 
 ## Toolkit
-- **Path of Building (PoE2)**: plan tree + gems; wait for the 1.0 update.
-- **poe2db.tw**: gems, mods, base types, league data.
-- **poe2wiki.net**: mechanics.
-- **Maxroll / Mobalytics**: build guides + planners (check they're updated for 1.0).
-- **poe.ninja (PoE2)**: what builds people actually play, economy prices.
-- **Official trade site** (pathofexile.com/trade2).
-- **Loot filter**: NeverSink's filter via **FilterBlade** (update it on launch day).
+- **Path of Building (PoE2)**, updated for 1.0.
+- **poe2db.tw**, **poe2wiki.net**: data and mechanics.
+- **Maxroll / Mobalytics**: 1.0 guides are tagged "[1.0]" or "Conquerors of Wraeclast 1.0". Check the date.
+- **poe.ninja (PoE2)**: what people actually play after a week.
+- **Trade:** pathofexile.com/trade2. **Loot filter:** NeverSink via FilterBlade (update on launch day).
 
-## Launch-day checklist
-- [ ] Read the 1.0 patch notes (or a good summary): class changes, Spirit, defences, league mechanic.
-- [ ] Pick starter + backup build; save a PoB/planner link in `../journal/build.md`.
-- [ ] Update loot filter (FilterBlade) and any overlay tools.
-- [ ] Note the launch time in your timezone; pre-download the patch.
-- [ ] Campaign plan: which skills to level with, when to swap to the real build.
-- [ ] Resist checks after each act (campaign penalties).
-
-## Sources
-- [Gamereactor: 1.0 on 11 Dec](https://www.gamereactor.eu/path-of-exile-2-1-0-release-december-11/)
-- [Inven Global: full release + 6 acts + endgame overhaul](https://www.invenglobal.com/articles/28295/path-of-exile-2-to-officially-launch-on-december-11-from-complete-6-act-campaign-to-massive-endgame-overhaul)
-- [KeenGamer: Shadow + Conquerors of Wraeclast](https://www.keengamer.com/articles/news/path-of-exile-2-adds-the-shadow-and-conquerors-of-wraeclast-league-at-its-december-11-launch/)
-- [VideoGamer: Shadow class + siege league](https://www.videogamer.com/news/path-of-exile-2-shadow-class-siege-league-reveal/)
-- [MMOHuts: new acts, classes, league](https://mmohuts.com/news/path-of-exile-2-hits-1-0-on-december-11-with-new-acts-classes-and-league)
-- [Path of Exile on X: league announcement](https://x.com/pathofexile/status/2118819394381832643)
-- [poe2db: Conquerors of Wraeclast league](https://poe2db.tw/Conquerors_of_Wraeclast_league)
-- [IGGM: league, Shadow, Duelist explained](https://www.iggm.com/news/poe-2-1-0-conquerors-of-wraeclast-league-shadow-duelist-major-updates-explained)
-- [GeekyInc: best league starters 1.0](https://www.geekyinc.com/path-of-exile-2-best-league-starter-builds-1-0/) · [Tier list 1.0](https://www.geekyinc.com/path-of-exile-2-tier-list-1-0-classes-ascendancies/)
+## Sources (read 2026-12-10)
+- [poe-vault: every class & ascendancy change in the 1.0 notes](https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-every-class-and-ascendancy-buff-and-nerf)
+- [Exiles Base: searchable 1.0.0 patch notes](https://exilesbase.com/poe2/patch-notes/1.0.0)
+- [poecaddy: Shadow overview](https://poecaddy.com/blog/path-of-exile-2-shadow-1-0) · [Shadow Act 1 leveling (ZiggyD)](https://poecaddy.com/blog/path-of-exile-2-shadow-leveling-act-1) · [Prospero's Coins](https://poecaddy.com/blog/path-of-exile-2-prosperos-coins) · [Master-at-Arms](https://poecaddy.com/blog/path-of-exile-2-master-at-arms-ascendancy) · [Duelist](https://poecaddy.com/blog/path-of-exile-2-duelist-1-0) · [class changes](https://poecaddy.com/blog/path-of-exile-2-1-0-class-changes) · [league explained](https://poecaddy.com/blog/path-of-exile-2-conquerors-of-wraeclast-league)
+- [The Click: Assassin](https://www.theclick.gg/path-of-exile-2-assassin-ascendancy/) · [Infiltrator](https://www.theclick.gg/path-of-exile-2-infiltrator-ascendancy/) · [Knight](https://www.theclick.gg/path-of-exile-2-knight-ascendancy/)
+- [Evergamer: best starter per class (Dec 9, CrimsonCasts tier list + Nova Gaming)](https://poe2.evergamer.com/best-1-0-starter-build-for-each-class-as-of-dec-9-2026)
+- [GeekyInc: league starters after the notes](https://www.geekyinc.com/path-of-exile-2-best-league-starter-builds-1-0/)
+- [AOEAH: Shadow builds](https://www.aoeah.com/news/4928--poe-2-10-best-shadow-builds-leveling-endgame--ssf) · [trap builds](https://www.aoeah.com/news/4973--poe-2-10-best-trap-skills--builds-league-starter-leveling--endgame) · [Witch builds](https://www.aoeah.com/news/4974--poe-2-10-best-witch-builds-conquerors-of-wraeclast) (gold-seller site: use for ideas, not numbers)
+- [Maxroll build guides list](https://maxroll.gg/poe2/build-guides) (no Shadow/Duelist guides yet on 10 Dec)

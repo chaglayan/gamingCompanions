@@ -6,15 +6,16 @@
 | | |
 |---|---|
 | League | **Conquerors of Wraeclast** (PoE2 **1.0**) |
-| Launch | **11 Dec 2026 (PST)**, hour _unknown_ |
-| Mode | _unknown_ (Softcore trade? SSF? Hardcore?) |
-| Previous league | Finished (name _unknown_) |
+| Launch | **11 Dec 2026, 11:00 PST** (19:00 UTC); realms close 10 Dec 23:00 PST |
+| Mode | **Softcore trade** |
+| Patch | 1.0.0 (notes 7 Dec + 8 Dec updates) |
+| Previous league | 0.5 (Disciple of Varashta) |
 
 ## Character
 | | |
 |---|---|
 | Name | _not created yet_ |
-| Class / Ascendancy | _undecided_ (see `../guides/league-1.0.md` shortlist) |
+| Class / Ascendancy | _undecided_. Leading pick: **Freezing Trap Infiltrator** (see `../guides/starter-picks-1.0.md`) |
 | Level | – |
 | Campaign / Atlas | – |
 | Currency | – |
@@ -24,14 +25,24 @@
 |---|---|
 | PoE2 experience | **Experienced**: main game, finished the previous league |
 | Spoiler level (Acts 5–6 story) | _ask on first session_ (default: no story spoilers) |
-| Playstyle likes | _unknown_ (melee / caster / minions / ranged? league starter vs. fun?) |
+| Playstyle likes | Open to anything. Interested in **traps / daggers** (Shadow), **swords** (Duelist), or **Witch chaos / dagger / trap** |
+| Risk | Doesn't mind a new/untested build |
+| Goals | Comfy mapping + league first, pinnacle bosses later |
+| Characters | Usually **1 endgame char**; alts rarely get far |
+| Build source | Made own build in 0.1; since then follows guides (Mobalytics etc.) |
 | Session style | _unknown_ |
 | Platform | PC (?) |
 | Language | English, casual |
 
-## Open questions for the player (first session after launch)
-- Trade or SSF? Softcore or Hardcore?
-- What did you play last league, and did you like it?
-- Want to try a new class (Shadow / Duelist), or a proven starter?
-- Story spoilers for Acts 5–6: none, or don't care?
-- Goals: campaign speed, Atlas completion, pinnacle bosses, currency, the league mechanic?
+## League history
+| Patch | Class / Ascendancy | Notes |
+|---|---|---|
+| 0.1 | Witch, **Infernalist** minions | Own build |
+| 0.2 | Huntress, **Amazon** | Guide build |
+| 0.3 | Warrior, **Warbringer** | Guide build |
+| 0.4 | Druid, **Shaman** | Guide build |
+| 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
+
+## Open questions for the player
+- Final pick: Infiltrator traps (recommended), Assassin, Lich or Duelist?
+- Story spoilers for Acts 5–6: none, or don't care? (ask at launch)
