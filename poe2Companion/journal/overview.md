@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | Name | _not created yet_ |
-| Class / Ascendancy | _undecided_. Leading pick: **Freezing Trap Infiltrator** (see `../guides/starter-picks-1.0.md`) |
+| Class / Ascendancy | _undecided_. Leading pick (v2, 11 Dec): **Plants Lich** (Witch); alt **Knight + Squire**. See `../guides/starter-picks-1.0.md` |
 | Level | – |
 | Campaign / Atlas | – |
 | Currency | – |
@@ -27,6 +27,8 @@
 | Spoiler level (Acts 5–6 story) | _ask on first session_ (default: no story spoilers) |
 | Playstyle likes | Open to anything. Interested in **traps / daggers** (Shadow), **swords** (Duelist), or **Witch chaos / dagger / trap** |
 | Risk | Doesn't mind a new/untested build |
+| Pace | **Not good at speedy play**; OK with **combo play if fun**. Avoid fast dash-chain builds |
+| Liked (11 Dec) | Witch, Plants, Knight's Squire (gearing a companion), Assassin's Prospero's Coins |
 | Goals | Comfy mapping + league first, pinnacle bosses later |
 | Characters | Usually **1 endgame char**; alts rarely get far |
 | Build source | Made own build in 0.1; since then follows guides (Mobalytics etc.) |
@@ -44,5 +46,5 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Final pick: Infiltrator traps (recommended), Assassin, Lich or Duelist?
+- Final pick: Plants Lich (recommended), ED Lich, Knight Squire or Shadow?
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)

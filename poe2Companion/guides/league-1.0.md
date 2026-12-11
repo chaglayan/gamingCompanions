@@ -4,7 +4,7 @@
 
 ## Launch
 - **11 Dec 2026, 11:00 PST** (= 19:00 UTC). Realms close **10 Dec 23:00 PST** (07:00 UTC on 11 Dec) for the patch.
-- Install ~**150 GB**. Free-to-play on PC, PS5, Xbox.
+- Install ~**150 GB** (Steam pre-download ~101 GB). Free-to-play on PC, PS5, Xbox.
 - Leagues: Conquerors of Wraeclast (SC trade), Hardcore, SSF. Early Access leagues are closed to new characters.
 - Every old character gets a free passive refund. Interludes are gone (6 acts).
 

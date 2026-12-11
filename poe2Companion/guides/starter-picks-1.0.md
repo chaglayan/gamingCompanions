@@ -1,62 +1,55 @@
 # Starter picks for 1.0 (Conquerors of Wraeclast)
 
-> Written **2026-12-10**, the day before launch, for this player: **softcore trade**, open to any playstyle, doesn't mind risk, goal = **comfy mapping first, bossing later**. Wanted: new class (Shadow daggers/traps, Duelist swords) **or** Witch again (chaos, daggers, traps). Usually 1 endgame character + an alt that stalls.
+> **v2, 2026-12-11** (launch day, re-scanned). Player: **softcore trade**, goal = comfy mapping first, bossing later. Usually 1 endgame char + an alt that stalls.
+> **New prefs (11 Dec):** *not good at speedy play*, OK with **combo play if it's fun**. Likes: **Witch** (was cool), **Plants** (hearing hype), **Knight's Squire** (gearing a companion), **Assassin's coins**.
 >
-> ⚠️ Nobody has played these on live servers. Re-check after **~1 week of poe.ninja data** (around 18 Dec).
+> ⚠️ Nobody has played these live. Re-check after **~1 week of poe.ninja data** (around 18 Dec).
 
 ## TL;DR
-| | Build | Why |
+| | Build | Why it fits you |
 |---|---|---|
-| 🥇 **Main** | **Freezing Trap Infiltrator** (Shadow) | Traps + daggers in one. Rated **S** on the post-patch-notes tier list. Good clear *and* bossing. |
-| 🥈 Alt / swap | **Viper Strike poison Assassin** (Shadow) | Dagger "Flicker Strike". Creators rated it **above S** for experienced players. Endgame tech costs currency (fine on trade). |
-| 🥉 Safe fallback | **Essence Drain + Contagion Lich** (Witch) | Chaos DoT, proven, buffed late scaling, new Soul Extraction for bosses. Most forgiving. |
-| 🎲 Wildcard | **Duelist: Knight (Squire)** or **Master-at-Arms** | Swords. Knight = "Start" pick, sword skills "at least high B". MaA revealed today, **no builds yet**: alt material. |
+| 🥇 **Main** | **Plants Lich** (Witch) | Slow, 1–3 buttons with a "water the plants" combo, very tanky, cheap. Plants look strong after the notes. |
+| 🔁 Same char, plan B | **ED + Contagion Lich** (Witch) | Same ascendancy: if plants disappoint, respec, don't reroll. |
+| 🥈 **Alt** | **Knight + Squire** (Duelist) | You gear a companion. Slower melee. Weaker ascendancy overall, so a fun alt, not the main. |
+| 🎲 If Shadow | **Infiltrator traps** over Assassin | Traps = set up then detonate (combo). Assassin's coins are cool, but its builds are fast dash-dash play. |
+
+Why the change from v1: v1 put Infiltrator first and Viper Strike Assassin second. Both lean on quick Stealth/dash chains, and you said speedy play isn't your thing.
 
 ---
 
-## 🥇 Freezing Trap Infiltrator (Shadow)
-**Plays like:** Shroud into Stealth, throw traps, they all go off when you break Stealth. Freeze the pack, then shatter it. Hit-and-run, not face-tank.
+## 🥇 Plants Lich (Witch)
+**Plays like:** cast **Thunderstorm** to "water" the area → your plant spells (**Entangle**, **Thrashing Vines**) Overgrow and explode (Accelerated Growth). Curse with Blasphemy + Temporal Chains (enemies are slowed, so the pace is relaxed). **Bonestorm** for single target.
+- **Guide:** [DEADRABB1T: [1.0] Plants Abyssal Lich League Starter (Mobalytics)](https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t) (1.0 version dated 8 Dec). He played the 0.5 version in HC and HCSSF. After the notes he says plants look *"really, really strong"*.
+- **1.0 patch notes for plants:** Accelerated Growth explosion **150–225** at lvl 20 (was 111–167). Malignant Growth (was Accelerated Growth II) hits harder (225–338) and has a bigger radius (2.5 m), but explodes after **3 s** (was 1.2). CrimsonCasts thinks that makes plants harder to play. Thrashing Vines now scales with cast speed.
+- **Defence (0.5 version, check the 1.0 guide):** low-life energy shield. **Eternal Life** locks life low, with flat damage reduction on top. The only required unique was **Atziri's Disdain** (could be gambled from helmets in Act 3).
+- **Entangle from level 1**: no awkward leveling swap.
+- **Endgame:** Abyssal Lich (after the **Vessel of Kulemak** fight, still in 1.0). Rupture the Flesh gives free corpse-explosion chains for clear.
+- **Bossing:** sustained damage, not one-shots. Fine for "bossing later", slower on pinnacles.
+- **Watch:** guide details are from 0.5 until you read the 1.0 page; Thunderstorm quality changed.
 
-- **Rating:** CrimsonCasts' Dec 9 league-starter tier list: Freezing Trap **S** (presumed Infiltrator). Evergamer: "Wait" only because it's untested live.
-- **Leveling (two routes in the guides, pick one):**
-  - Mobalytics (imexile): Shroud + Shrapnel Trap in Act 1 → Freezing Trap to extract Impales → **Concussive Trap** at lvl ~6 as the shatter/boss button. Herald of Ice for Spirit. Frost Bomb for exposure on bosses.
-  - AOEAH / ZiggyD-style: **Viper Strike + Shroud** through Act 1 (faster before you have cooldown recovery), switch to traps around lvl 19.
-- **Core loop:** Shrapnel/Cluster Trap (apply Impales) → Freezing Trap (extract → ice fragments + freeze) → Concussive Trap (shatter frozen = huge hit).
-- **Bossing:** **Cluster Trap** (gem tier XIII) + Fire Trap / Electrocution Trap (electrify Impales), Concussive on frozen bosses. **Izaro's Prototype** re-arms traps.
-- **Mapping:** one-button Freezing Trap + **Dart Traps** (Lord's Labyrinth) later; Null Trap is the other clear option.
-- **Ascendancy order (?):** 1 **Expert Planning** (30% CDR + extra cooldown use; mandatory first) → 2 Stolen Sight or Perfect Crime/Scapegoat (defence) → 3 **Lord's Labyrinth** → 4 **Izaro's Prototype**.
-- **Defences:** life + evasion in the campaign, evasion/ES in maps. Blind (Shroud blinds Uniques within 8 m) powers Stolen Sight. Scapegoat Shade soaks 20% of hits.
-- **Watch out:** every trap has a cooldown, so it feels slow until you have CDR. Less mobile than dagger builds.
-- **Guides:** [Mobalytics: [1.0] Infiltrator Traps (imexile)](https://mobalytics.gg/poe-2/builds/infiltrator-traps-imexile) · [Mobalytics: [1.0] Shadow leveling (Fubgun)](https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide) · [AOEAH trap builds](https://www.aoeah.com/news/4973--poe-2-10-best-trap-skills--builds-league-starter-leveling--endgame)
+## 🔁 ED + Contagion Lich (plan B, same character)
+- Essence Drain + Contagion spread chaos DoT, **Soul Extraction** pops Decay for boss burst. ED scales much harder late in 1.0.
+- Tier list: promoted to **A** (CrimsonCasts, 9 Dec). Evergamer "Start".
+- Guides: DEADRABB1T [1.0] ED Contagion Lich (Mobalytics, 7 Dec), Maxroll [Essence Drain Lich](https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide).
+- **Point:** if plants feel bad, **respec on the same Lich** instead of rerolling. Fits the "1 endgame char" habit.
 
-## 🥈 Viper Strike poison Assassin (Shadow)
-**Plays like:** Shroud → Viper Strike dashes to a target and bursts poison. A kill resets Shroud, so you chain pack to pack ("the Shadow's Flicker Strike", ZiggyD).
+## 🥈 Knight + Squire (Duelist), the alt
+**Plays like:** sword melee with a **Squire** companion you equip (weapon, armour, even uniques) and give any melee skill gem. Plus banners and a chariot charge.
+- **Squire unlocks at ~level 18–20** (your first ascendancy points). Take **Esteemed Mentor / Summon Squire** first.
+- **Guide:** [Jorgen: [1.0] Strength Stacking Squire Knight (Mobalytics, 10 Dec)](https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-strength-stacking-squire-knight). Squire runs Earthshatter + Infernal Cry; some mechanics untested. Also [Lowepe's [1.0] Cyclone Duelist](https://mobalytics.gg/poe-2/builds/duelist-starter-lowepe) (has Squire setups).
+- **Ratings:** Evergamer "Start"; another tier list has Knight at **C** (the non-Squire nodes are weak). P4wnyhof plans to start Knight.
+- **Risk:** the Squire is only as good as his weapon. Budget for **two** good weapons.
 
-- **Rating:** CrimsonCasts put the poison daggers on the Assassin in a joke tier **above S**, then said **A** is the fair grade for a new player.
-- **Leveling:** dagger from the start, Viper Strike from the first gem. Dual daggers from your first rare. Supports that stood out: Brutality, Vampirism, Conceal, Corrosion (on Viper Strike).
-- **Endgame scaling:** **Lethal Venom** wants poisons that expire very fast (timeless-jewel tech like Fast Rot) to turn them into Necrotic Poison. **Expensive and conditional**, but doable on trade. Plague Bearer (Spirit) for a Necrotic nova.
-- **Bossing:** Reaper's Touch +15% vs Uniques, **Prospero's Coins** from bosses (2 slots), Assassin's Mark.
-- **Defences:** Into the Shadows (Deflect in Stealth), Dark Fortune Shadowcloak, Bloodstalker heal on prey kill.
-- **Why not #1:** endgame power hinges on Lethal Venom tech and coin RNG; more to figure out week 1.
-
-## 🥉 Essence Drain + Contagion Lich (Witch)
-**Plays like:** classic chaos DoT. Essence Drain + Contagion to spread, curse, move on. Bosses: stack Decay, pop it with **Soul Extraction**.
-
-- **Rating:** promoted to **A** on CrimsonCasts' list after its rework; Nova Gaming calls Lich a day-one winner. AOEAH: "most established Witch league starter".
-- **1.0 changes that matter:** Essence Drain does a bit less early but scales much harder (lvl 20 454.8 dps, lvl 30 2368). **Decay** + Soul Extraction = new boss burst. Contagion's *poison* spread nerf doesn't hurt this build.
-- **Leveling (AOEAH):** Unearth early → Contagion + ED ASAP → Bone Storm for bosses → Despair, Dark Effigy, Blasphemy/Temporal Chains later. Buy wands/foci with +chaos spell levels.
-- **Caveat:** wands lost a level of "+all spells" (max +3) and spell-damage prefixes shrank. Maxroll's ED Lich guide is still the 0.5.5 version (last updated 4 Sep).
-- **Why pick it:** lowest risk, Eternal Life tankiness, very trade/SSF friendly. Good backup if Shadow feels bad by Act 2–3.
-
-## 🎲 Duelist (swords)
-- **Knight:** Squire companion you gear (takes any melee gem), banners, chariot charge. Evergamer "Start", sword skills "at least high B".
-- **Leveling ideas in guides:** Bloodied Blade → Charged Slash/Sand Scour → **Cyclone** (2 swords or 2H) late campaign. Mobalytics has [Ulf's [1.0] Duelist starter](https://mobalytics.gg/poe-2/profile/ulfhednar/builds/1-0-ulf-s-duelist-league-starter) and [Lowepe's [1.0] Cyclone starter](https://mobalytics.gg/poe-2/builds/duelist-starter-lowepe), both early/WIP.
-- **Master-at-Arms:** throw-your-weapon elemental hazard, pick-one culture/defence nodes, extra weapon set + free Weapon Masteries. Fun on paper; wait for a guide.
+## 🎲 Shadow, if you still want it
+- **Prospero's Coins are Assassin-only.** Bosses drop corrupted coins with 2 mods each, you slot 2. Coins are small versions of other ascendancies' effects.
+- **But** Assassin builds are fast: Maxroll's ZiggyD [Dagger Shadow leveling guide](https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide) (11 Dec) is Shroud → Viper Strike / Blade of Night ambush chains, "high mobility".
+- **Infiltrator traps** play more like a combo: throw traps in Stealth → they fire in order → shatter frozen packs. Freezing Trap was rated **S**. Guide: [imexile [1.0] Infiltrator Traps](https://mobalytics.gg/poe-2/builds/infiltrator-traps-imexile). Cooldowns make it feel slow early.
+- Other Assassin guides seen: [Scorpius [1.0] Ultimate Shadow Assassin](https://mobalytics.gg/poe-2/builds/scorpius-shadow-league-starter), [Lazy Exile [1.0] Shadow Eclipse Assassin](https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter) (not checked: Mobalytics blocks my fetches).
 
 ---
 
 ## Suggested plan
-1. **Main:** Freezing Trap Infiltrator. Follow one guide's leveling route; ascend in Act 2 with Expert Planning first.
-2. **Check-in after Act 2–3:** if traps feel clunky, roll the **Lich** (proven) rather than forcing it.
-3. **Alt (if any):** Viper Strike Assassin. Same class, shares daggers/knowledge. Or a Duelist once guides exist.
-4. **~18 Dec:** check poe.ninja for what Infiltrators actually run, then lock the endgame tree.
+1. **Main: Plants Lich.** Follow DEADRABB1T's 1.0 guide (open it on the phone; I can't read Mobalytics).
+2. **Act 2–3 check-in:** plants fun? If not, swap to ED Contagion on the same Lich.
+3. **Alt: Knight + Squire** when you want a break. The Squire gearing is the fun part.
+4. **~18 Dec:** check poe.ninja for Lich trees/gear, lock the endgame plan.
