@@ -1,7 +1,7 @@
 # Build
 
-> **12 Dec (latest): leaning to start the Witch (ED + Contagion Lich), then try Infiltrator / Shadow as the experiment.** Not confirmed yet. Both plans below: Lich first, Infiltrator second. Reasoning: `../guides/starter-picks-1.0.md`.
-> Status: **plan only**: character not created / no photos yet. Numbers below are from pre-launch plans + PoE2DB gem data; check in-game tooltips.
+> **12 Dec: going Lich (Witch, ED + Contagion).** Player asked for "my Lich build, everything to level 10". Infiltrator stays as Plan B (experiment later).
+> Status: **character just starting / no photos yet**. Numbers are from planners + PoE2DB; check in-game tooltips.
 
 # Plan A: ED + Contagion Lich (Witch)
 
@@ -9,9 +9,78 @@
 |---|---|
 | Guide | **DEADRABB1T [1.0] ED Contagion Lich League Starter** (Mobalytics, updated 11 Dec): leveling, early mapping, low-life and full-life endgame |
 | Reference | Maxroll Essence Drain Lich (+ leveling guide) by havoc: **still 0.5.5** (4 Sep), so use it for ideas, not numbers |
-| Planner link | _player to paste_ |
+| Planner link | Leveling: [Maxroll havoc ED Lich planner](https://maxroll.gg/poe2/planner/0638i0g5) (1.0, 12 Dec). Endgame: DEADRABB1T on Mobalytics (_player to paste link_) |
 | Playstyle | Contagion on a pack → Essence Drain → move on, let it tick. Bosses: stack debuffs, Despair, Dark Effigy, later Soul Extraction |
 | Defence | Energy Shield. Endgame: **low life** + Eternal Life + Soulless Form |
+
+## Level 1–10 (Act 1): the plan
+> Source: **Maxroll havoc ED Lich leveling planner** ([0638i0g5](https://maxroll.gg/poe2/planner/0638i0g5)), **updated for 1.0 on 12 Dec**. The guide *text* on Maxroll is still 0.5, so the planner wins where they differ. Route from ZiggyD's 1.0 league-start guide (11 Dec). DEADRABB1T's Mobalytics guide may open differently (Entangle/Volcano); either works.
+
+### Route + gems
+| Lvl | Where | Do |
+|---|---|---|
+| 1 | Riverbank | Kill the Bloated Miller. **Chaos Bolt** comes from the starting Withered Wand. |
+| 2 | Town + Clearfell | Gems from Miller, Renly's reward and the **Abandoned Stash** (Mysterious Campsite) → **Skeletal Sniper, Flame Wall, Unearth**. **Beira** = +10% cold res (Unearth her wolf corpses so she can't use them). |
+| 3 | Mud Burrow | **Devourer** → lvl-2 uncut → **Contagion**. Renly's support reward → **Fire Attunement** on Sniper. |
+| 3–5 | Grelwood | **Areagne's Hut**: cauldron = Medium flasks, kill Areagne = support. Add **Chain I → Chaos Bolt**, **Zenith I → Contagion**. Brambleghast (lvl-1 uncut) optional. |
+| 5–6 | Red Vale | 3 Rust Altars + **Rust King** → lvl-3 uncut → **Essence Drain**. Loot every weapon pile (all lvl-5 bases). |
+| **6** | **Swap** | See "From level 6" below. Unearth goes. |
+| 6–8 | Grim Tangle → Cemetery | Rotten Druid (support, opt). Ancient Ruins sarcophagus = ring. Draven, Asinia (Embattled Trove = support), Lachlann. |
+| 8–10 | Hunting Grounds | **Crowbell = +2 points**. Dryadic Ritual (support), Ritual Site (lvl-4 uncut) optional. |
+| 10 | Town | **Greater Life + Mana flasks** (Una, 80–500 gold, if none dropped). |
+| next | Freythorn, Ogham Farmlands | Una's Lute (+2 points), 3 Rituals + King in the Mists → Gembloom Skull: **+30 Spirit + Withering Presence**. Finn: take the **Sapphire charm** (for Count Geonor). |
+
+League: grab the small **supply caches** in each zone and hand them to **Varric** (Conquerors troops).
+
+### Skill setups
+| Lvl | Skill | Supports |
+|---|---|---|
+| 2 | Chaos Bolt · Skeletal Sniper · Flame Wall · Unearth | – |
+| 3 | + Contagion | Sniper + **Fire Attunement** |
+| 3–5 | Chaos Bolt + **Chain I** · Contagion + **Zenith I** | |
+| **6–14** | **Essence Drain** | **Chain I + Zenith I** |
+| | Contagion | **Rapid Casting I** |
+| | Chaos Bolt | **Unleash** |
+| | Skeletal Sniper | Fire Attunement |
+| | Flame Wall | – |
+| End of Act 1 | Contagion + Rapid Casting I + **Magnified Area I** · **Withering Presence + Prolonged Duration I** · Sniper/Flame Wall optional | |
+
+Supports need a bit of Str (Fire Attunement) and Dex (Chain I): that's what the two +5 attribute nodes are for.
+
+### How to play it
+- **Lvl 1–5:** Flame Wall + Unearth for packs, Chaos Bolt to finish. **Boss/rare:** Flame Wall on them → **Command: Gas Arrow** (Snipers' gas explodes; Gas Arrow got a big 1.0 buff, 4 s cooldown).
+- **Lvl 6+ packs:** **Contagion first, then Essence Drain** into the pack. Pull packs together. Small groups: ED alone (it chains).
+- **Lvl 6+ bosses:** ED + Contagion → spam **Chaos Bolt** for Wither (1.0: each stack = 5% more DoT taken, up to 10 = +50% for ED) → Flame Wall + Gas Arrow on cooldown → re-apply ED.
+- **Zenith:** 30% more damage above 90% mana. Top up with the mana flask before big ED casts.
+- 1.0 note: early ED is a bit weaker than in 0.5 (scales harder later), so the Sniper/Flame Wall combo carries Act 1 bosses.
+
+### Passive tree, first 16 points (in order)
+| # | Node | What |
+|---|---|---|
+| 1–4 | Spell Damage ×4 | 8–10% spell damage each |
+| 5 | **Raw Power** | 20% spell damage, +10 Int |
+| 6 | Elemental Damage | |
+| 7 | Infused Spell Damage | |
+| 8 | **Principal Infusion** | infusion duration, remnant pickup range |
+| 9 | Infused Spell Damage | |
+| 10 | Elemental Damage | |
+| 11–12 | +5 Attribute ×2 | **Str** + **Dex** (for the supports) |
+| 13–15 | Spell Damage ×3 | |
+| 16 | **Potent Incantation** | 30% spell damage, 5% less cast speed |
+- About 11–13 points by level 10 (9 from levels + Crowbell, Lute soon after).
+- After that: Chaos Damage and Duration ×3 → **Lingering Horror**, then **Eldritch Empowerment** + ES nodes → Melding → Dampening Shield → Void.
+- Node names from PoB's 0.5 tree data matched to the 1.0 planner's node IDs. Small value changes in 1.0 possible: trust the in-game tooltip / the planner.
+
+### Gear to 10
+- **Boots: 10% movement speed** ASAP (transmute + augment every pair of boots).
+- **Wand:** keep a **Withered Wand** (it gives Chaos Bolt). Want **+1 chaos skills** (item level 2+), **+1 spell skills** (ilvl 5+) or spell/chaos damage. Transmute + augment them.
+- **Focus** off-hand: +1 spell skills from ilvl 10, or spell damage. Check caster vendors every town visit.
+- **Flasks:** Medium at lvl 4 (Grelwood cauldron), Greater at lvl 10. "of the Foliage" (charges/sec) is great.
+- **Rings/amulet:** Ruby ring ~lvl 8, attribute amulets. **Stone charm** stops stun-locks.
+- **ES gear** for Eldritch Empowerment later: body + helmet first.
+- Vendor regex (paste into vendor search): `"\d+% i.+mov|d Spell D|os D|ell s|Lif|m En|red w"` (move speed, spell/chaos damage, +levels, life, ES, Withered Wands).
+- Trade league: **don't spend Exalts / Chaos / Divines** on leveling gear.
+- Heads-up for end of Act 1: **30–40% cold res** for Count Geonor (Beira 10% + Sapphire ring from lvl 12 + Sapphire charm).
 
 ## Skills
 | Skill | Role |

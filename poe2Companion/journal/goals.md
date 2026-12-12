@@ -3,16 +3,24 @@
 ## Before launch (now → 11 Dec 2026, 11:00 PST / 19:00 UTC)
 - [x] Patch notes read; `../guides/league-1.0.md` refreshed (10 Dec).
 - [x] Mode: **Softcore trade**.
-- [ ] Confirm starter: leaning **ED Contagion Lich** first, Infiltrator as experiment (both plans in `build.md`). See `../guides/starter-picks-1.0.md`.
+- [x] Starter: **ED Contagion Lich** (12 Dec). Infiltrator later.
 - [ ] Open the chosen Mobalytics guide on the phone/2nd screen; save the link in `build.md`.
 - [ ] Pre-download (~150 GB), update FilterBlade loot filter + PoB.
 
 ## Campaign (Acts 1–6)
-- [ ] Pick a planner (Fubgun Mobalytics or Palsteron Maxroll); follow `build.md` leveling table.
-- [ ] Carry a dagger (Shroud, Ethereal Knives need one) + trap weapon.
-- [ ] Act 2: full-craft the lvl-16 trap base; ascend → **Expert Planning**.
-- [ ] Act 2: first ascension (Lich).
-- [ ] Lvl 52: respec for Cluster Trap + Weaver's Trap.
+**Now: level 1 → 10 (Act 1)** (details: `build.md` → Level 1–10)
+- [ ] Clearfell: Sniper + Flame Wall + Unearth, Beira (+10% cold res)
+- [ ] Mud Burrow: Devourer → Contagion; Fire Attunement on Sniper
+- [ ] Grelwood: Medium flasks, Chain I + Zenith I
+- [ ] Red Vale: Rust King → **Essence Drain**, swap at lvl 6
+- [ ] Cemetery: ring, 3 bosses
+- [ ] Hunting Grounds: Crowbell (+2 points)
+- [ ] Lvl 10: Greater flasks; 10% move-speed boots by now
+- [ ] Supply caches → Varric (league)
+
+**Later**
+- [ ] End of Act 1: Lute (+2), Gembloom (+30 Spirit, Withering Presence), 30–40% cold res for Count Geonor.
+- [ ] Act 2: first ascension → Eldritch Empowerment. Lvl 25: Chiming Staff in weapon set 2 for Sigil of Power.
 - [ ] Resists after each act; recruit troops at league points of interest.
 
 ## Endgame

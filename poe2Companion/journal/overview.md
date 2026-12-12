@@ -15,8 +15,8 @@
 | | |
 |---|---|
 | Name | _not created yet_ |
-| Class / Ascendancy | _undecided_. **Leaning (12 Dec, latest): start Witch: ED + Contagion Lich**, then experiment with Infiltrator / Shadow. Not confirmed. See `../guides/starter-picks-1.0.md` |
-| Level | – |
+| Class / Ascendancy | **Witch → Lich, ED + Contagion** (chosen 12 Dec). Infiltrator / Shadow later as the experiment |
+| Level | 1 (starting, 12 Dec). Plan to lvl 10 in `build.md` |
 | Campaign / Atlas | – |
 | Currency | – |
 
@@ -46,6 +46,5 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Started playing yet? Which character? (ask 12 Dec)
-- Which planner: Fubgun (Mobalytics) or Palsteron (Maxroll)? Paste the link.
+- Using Maxroll havoc's leveling planner for now. Endgame guide: DEADRABB1T (Mobalytics)? Paste the link when ready.
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)

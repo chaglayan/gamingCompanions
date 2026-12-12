@@ -14,6 +14,11 @@
 - GGG rarely nerfs builds mid-league unless a bug/exploit is involved (player knows this; don't over-warn about nerf risk).
 - Impale: capped at 20 stacks; hits that can Impale never extract. Freeze can be consumed 1× normal/magic, 2× rare, 3× unique.
 
+## Lich leveling (told 2026-12-12)
+- Act 1 bosses: Flame Wall + Skeletal Sniper's Command: Gas Arrow (1.0 buff: much more damage, 4 s cooldown).
+- Early ED is a bit weaker in 1.0, scales harder later. Wither (Chaos Bolt) = 5% more DoT taken per stack, up to 10.
+- Zenith: 30% more damage above 90% mana.
+
 ## Conquerors of Wraeclast (league mechanic)
 - Recruit troops at campaign points of interest, fight big battles from the front line; battle bosses drop Treasury keys.
 - Endgame stronghold for 1 of 3 factions; up to 3 commanders run maps for you.

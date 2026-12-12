@@ -62,6 +62,7 @@ Update `goals.md` to match.
 ## Housekeeping
 
 - **Research:** network is unrestricted, but the WebFetch tool may refuse hosts; use `curl` into the scratchpad + an HTML-to-text script (see `../wowCompanion/CLAUDE.md`). Don't try to get around bot protection (403s); use another site. Good PoE2 sources: official patch notes / forum, poe2db.tw, poe2wiki.net, Maxroll, Mobalytics, poe.ninja (PoE2), Path of Building (PoE2).
+- **Maxroll planners:** raw JSON at `https://planners.maxroll.gg/profiles/poe2/<planner id>` (gem steps, passive node IDs, gear). Node names: PoB-PoE2 `src/TreeData/<ver>/tree.json` on raw.githubusercontent (no 1.0 folder yet on 12 Dec; 0_5 matched fine).
 - **Videos:** `ffmpeg -i in.MOV -vf "fps=1,tile=3x3" out%d.jpg` into the scratchpad, then read the tiles.
 - Real dates in logs. Note the league + patch version in `overview.md`.
 - **Commit and push after every meaningful update** (the container is ephemeral).
