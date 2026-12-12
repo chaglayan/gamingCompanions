@@ -123,157 +123,605 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
 
 <script type="application/json" id="journal-data">
 {
-  "updated": "12 Dec 2026",
-  "char": {
-    "name": "Lich",
-    "nameNote": "name not sent yet",
-    "level": 1,
-    "cls": "Witch",
-    "asc": "Lich (from Act 2)",
-    "build": "Essence Drain + Contagion",
-    "league": "Conquerors of Wraeclast · Softcore trade",
-    "zone": "Act 1",
-    "spot": "The Riverbank",
-    "target": 10,
-    "stats": [["Life","–",""],["Energy shield","–",""],["Mana","–",""],["Spirit","–",""],["Fire","–","fire"],["Cold","–","cold"],["Lightning","–","light"],["Chaos","–","chaos"]]
-  },
-  "now": [
-    {"id":"g1","title":"The Riverbank","at":"Level 1","items":[
-      {"id":"n01","text":"Kill the <b>Bloated Miller</b> and keep his uncut gem.","key":true},
-      {"id":"n02","text":"Fight with <b>Chaos Bolt</b>: it comes from your starting Withered Wand."}
-    ]},
-    {"id":"g2","title":"Town + Clearfell","at":"Level 2","items":[
-      {"id":"n03","text":"Take Renly's quest gem, then loot the <b>Abandoned Stash</b> (Mysterious Campsite) for another."},
-      {"id":"n04","text":"Cut the 3 gems into <b>Skeletal Sniper</b>, <b>Flame Wall</b> and <b>Unearth</b>.","key":true},
-      {"id":"n05","text":"Kill <b>Beira of the Rotten Pack</b>, eat the head: +10% cold res.","note":"Unearth the wolf corpses so she can't use them."},
-      {"id":"n06","text":"Grab the small supply caches in each zone, give them to <b>Varric</b>.","note":"League mechanic: this builds your troops."},
-      {"id":"n07","text":"Watch for boots with <b>10% movement speed</b>; transmute every pair."}
-    ]},
-    {"id":"g3","title":"Mud Burrow","at":"Level 3","items":[
-      {"id":"n08","text":"Kill <b>The Devourer</b>: level-2 uncut gem → <b>Contagion</b>.","key":true},
-      {"id":"n09","text":"Portal to town: Renly's support → <b>Fire Attunement</b> on Skeletal Sniper."}
-    ]},
-    {"id":"g4","title":"The Grelwood","at":"Level 3–5","items":[
-      {"id":"n10","text":"Areagne's Hut: loot the cauldron for <b>Medium flasks</b>, kill Areagne for a support gem."},
-      {"id":"n11","text":"Link <b>Chain I → Chaos Bolt</b> and <b>Zenith I → Contagion</b>.","key":true},
-      {"id":"n12","opt":true,"text":"Brambleghast: level-1 uncut gem."},
-      {"id":"n13","text":"Activate the Tree of Souls waypoint and the Grim Tangle waypoint."}
-    ]},
-    {"id":"g5","title":"The Red Vale","at":"Level 5–6","items":[
-      {"id":"n14","text":"Activate the 3 Rust Altars, kill <b>The Rust King</b>: level-3 uncut → <b>Essence Drain</b>.","key":true},
-      {"id":"n15","text":"Loot every weapon pile: a better wand or focus is likely."},
-      {"id":"n16","text":"Hand the 3 runes to Renly, then do the Tree of Souls step with Una."}
-    ]},
-    {"id":"g6","title":"Level 6: the swap","at":"Open the gem panel (G)","items":[
-      {"id":"n17","text":"<b>Essence Drain</b> + Chain I + Zenith I","key":true},
-      {"id":"n18","text":"<b>Contagion</b> + Rapid Casting I (move Zenith to Essence Drain)"},
-      {"id":"n19","text":"<b>Chaos Bolt</b> + Unleash (move Chain to Essence Drain)"},
-      {"id":"n20","text":"Keep Skeletal Sniper + Fire Attunement and Flame Wall. <b>Unearth</b> comes out."},
-      {"id":"n21","text":"Send Claude a photo of the gem panel."}
-    ]},
-    {"id":"g7","title":"Grim Tangle + Cemetery of the Eternals","at":"Level 6–8","items":[
-      {"id":"n22","opt":true,"text":"The Rotten Druid: support gem."},
-      {"id":"n23","text":"Ancient Ruins sarcophagus: a guaranteed <b>ring</b>."},
-      {"id":"n24","text":"Mausoleum: kill <b>Draven</b>. Tomb: kill <b>Asinia</b>.","note":"Optional: Embattled Trove ambush in the Tomb = support gem."},
-      {"id":"n25","text":"Back in the Cemetery: kill <b>Lachlann of Endless Lament</b>."}
-    ]},
-    {"id":"g8","title":"Hunting Grounds","at":"Level 8–10","items":[
-      {"id":"n26","text":"Kill <b>The Crowbell</b>: +2 passive points.","key":true},
-      {"id":"n27","opt":true,"text":"Dryadic Ritual (support gem), Ritual Site (level-4 uncut gem)."},
-      {"id":"n28","text":"Level 10: <b>Greater Life + Mana flasks</b> (drops, or Una for 80–500 gold)."},
-      {"id":"n29","text":"Send Claude photos: character sheet (C), gems (G), passive tree (P)."}
-    ]}
-  ],
-  "stages": [
-    {"id":"s1","title":"Level 1–2","gems":[
-      {"sk":"Chaos Bolt","sup":[],"why":"From the Withered Wand. Finishes things, stacks Wither."},
-      {"sk":"Flame Wall","sup":[],"why":"Pack clear, and the fuse for Gas Arrow."},
-      {"sk":"Unearth","sup":[],"why":"Pack clear, turns corpses into bone minions."},
-      {"sk":"Skeletal Sniper","sup":[],"why":"Command: Gas Arrow on bosses and rares."}
-    ]},
-    {"id":"s2","title":"Level 3–5","gems":[
-      {"sk":"Chaos Bolt","sup":["Chain I"],"why":""},
-      {"sk":"Contagion","sup":["Zenith I"],"why":"From the Devourer."},
-      {"sk":"Skeletal Sniper","sup":["Fire Attunement"],"why":"Renly's support reward."},
-      {"sk":"Flame Wall","sup":[],"why":""},
-      {"sk":"Unearth","sup":[],"why":""}
-    ]},
-    {"id":"s3","title":"Level 6–14","gems":[
-      {"sk":"Essence Drain","sup":["Chain I","Zenith I"],"why":"Main skill: clear + single target."},
-      {"sk":"Contagion","sup":["Rapid Casting I"],"why":"Cast first: spreads Essence Drain when things die."},
-      {"sk":"Chaos Bolt","sup":["Unleash"],"why":"Boss Wither stacks."},
-      {"sk":"Skeletal Sniper","sup":["Fire Attunement"],"why":"Keep for the Gas Arrow burst."},
-      {"sk":"Flame Wall","sup":[],"why":""}
-    ]},
-    {"id":"s4","title":"End of Act 1","gems":[
-      {"sk":"Essence Drain","sup":["Chain I","Zenith I"],"why":"Bosses: Swift Affliction I instead of Chain I."},
-      {"sk":"Contagion","sup":["Rapid Casting I","Magnified Area I"],"why":""},
-      {"sk":"Chaos Bolt","sup":["Unleash"],"why":""},
-      {"sk":"Withering Presence","sup":["Prolonged Duration I"],"why":"Spirit gem from the Gembloom Skull (Freythorn)."},
-      {"sk":"Skeletal Sniper + Flame Wall","sup":["Fire Attunement"],"why":"Optional by now."}
-    ]}
-  ],
-  "combos": [
-    "<b>Packs (6+):</b> Contagion first, then Essence Drain into the pack. Pull packs together. 1–2 enemies: Essence Drain alone (it chains).",
-    "<b>Bosses (6+):</b> Essence Drain + Contagion → spam Chaos Bolt for Wither (each stack = 5% more DoT taken, up to 10) → re-apply Essence Drain.",
-    "<b>Burst:</b> Flame Wall on the boss, then Command: Gas Arrow. Fire sets off the gas. Gas Arrow got a big 1.0 buff (4 s cooldown).",
-    "<b>Zenith:</b> 30% more damage above 90% mana. Drink the mana flask before a big Essence Drain cast."
-  ],
-  "spent": 0,
-  "tree": [
-    {"n":"1–4","name":"Spell Damage ×4","d":"8–10% spell damage each","notable":false},
-    {"n":"5","name":"Raw Power","d":"20% spell damage, +10 Int","notable":true},
-    {"n":"6","name":"Elemental Damage","d":"","notable":false},
-    {"n":"7","name":"Infused Spell Damage","d":"","notable":false},
-    {"n":"8","name":"Principal Infusion","d":"Infusions last longer, remnants picked up from further away","notable":true},
-    {"n":"9","name":"Infused Spell Damage","d":"","notable":false},
-    {"n":"10","name":"Elemental Damage","d":"","notable":false},
-    {"n":"11–12","name":"+5 Attribute ×2","d":"One Strength (Fire Attunement), one Dexterity (Chain I)","notable":false},
-    {"n":"13–15","name":"Spell Damage ×3","d":"","notable":false},
-    {"n":"16","name":"Potent Incantation","d":"30% spell damage, 5% less cast speed","notable":true},
-    {"n":"17+","name":"Chaos Damage and Duration ×3 → Lingering Horror","d":"Then Eldritch Empowerment + energy shield: Melding, Dampening Shield, Void","notable":false}
-  ],
-  "gear": [
-    ["Weapon","","Withered Wand: +1 chaos or spell skills, spell/chaos damage"],
-    ["Off-hand","","Focus: +1 spell skills (item level 10+) or spell damage"],
-    ["Helmet","","Energy shield"],
-    ["Body","","Energy shield (biggest ES slot)"],
-    ["Gloves","",""],
-    ["Boots","","10% movement speed first"],
-    ["Belt","",""],
-    ["Amulet","","Attribute amulet is fine"],
-    ["Ring 1","","Ruby ring around level 8"],
-    ["Ring 2","","Sapphire ring from level 12 (cold res)"],
-    ["Flasks","","Medium at 4, Greater at 10"],
-    ["Charms","","Stone charm (stops stun-locks)"]
-  ],
-  "res": [["Fire",null,"var(--fire)"],["Cold",10,"var(--cold)"],["Lightning",null,"var(--light)"],["Chaos",null,"var(--chaos)"]],
-  "resNote": "Cold 10% assumes you've eaten Beira's head. Aim for 30–40% cold before Count Geonor at the end of Act 1.",
-  "regex": "\"\\d+% i.+mov|d Spell D|os D|ell s|Lif|m En|red w\"",
-  "lookFor": [
-    "Paste the regex below into every vendor's search box: it lights up movement speed, spell/chaos damage, +skill levels, life, energy shield and Withered Wands.",
-    "Transmute and augment white Withered Wands, foci and boots.",
-    "Trade league: don't spend Exalted, Chaos or Divine orbs on leveling gear."
-  ],
-  "tips": [
-    "Early Essence Drain is a bit weaker in 1.0 than last league; it scales harder later. The Flame Wall + Gas Arrow combo carries Act 1 bosses.",
-    "Ascendancy comes in Act 2: first pick is <b>Eldritch Empowerment</b> (30% more spell damage, costs a bit of ES per cast). Start wearing ES gear before then.",
-    "Level 25: put a Chiming Staff in weapon set 2 for Sigil of Power.",
-    "Act 1 end: take the Sapphire charm from Finn for Count Geonor."
-  ],
-  "photos": [
-    "Character sheet (C): life, ES, mana, spirit, resistances",
-    "Skill gems (G): all skills and supports",
-    "Passive tree (P): zoomed so node names are readable",
-    "Any item you're unsure about (hold Alt for mod details)"
-  ],
-  "links": [
-    ["Maxroll leveling planner (havoc, 1.0)","https://maxroll.gg/poe2/planner/0638i0g5"],
-    ["Maxroll ED Lich leveling guide (text still 0.5)","https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide"],
-    ["Maxroll 1.0 league start leveling guide","https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide"],
-    ["DEADRABB1T ED Contagion Lich (Mobalytics)","https://mobalytics.gg/poe-2/builds/ed-contagion-lich-deadrabb1t"],
-    ["1.0 patch notes (Maxroll)","https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes"]
+ "updated": "12 Dec 2026",
+ "char": {
+  "name": "Lich",
+  "nameNote": "name not sent yet",
+  "level": 1,
+  "cls": "Witch",
+  "asc": "Lich (from Act 2)",
+  "build": "Essence Drain + Contagion",
+  "league": "Conquerors of Wraeclast · Softcore trade",
+  "zone": "Act 1",
+  "spot": "The Riverbank",
+  "target": 10,
+  "stats": [
+   [
+    "Life",
+    "–",
+    ""
+   ],
+   [
+    "Energy shield",
+    "–",
+    ""
+   ],
+   [
+    "Mana",
+    "–",
+    ""
+   ],
+   [
+    "Spirit",
+    "–",
+    ""
+   ],
+   [
+    "Fire",
+    "–",
+    "fire"
+   ],
+   [
+    "Cold",
+    "–",
+    "cold"
+   ],
+   [
+    "Lightning",
+    "–",
+    "light"
+   ],
+   [
+    "Chaos",
+    "–",
+    "chaos"
+   ]
   ]
+ },
+ "now": [
+  {
+   "id": "g1",
+   "title": "The Riverbank",
+   "at": "Level 1",
+   "items": [
+    {
+     "id": "n01",
+     "text": "Kill the <b>Bloated Miller</b> and keep his uncut gem.",
+     "key": true
+    },
+    {
+     "id": "n02",
+     "text": "Fight with <b>Chaos Bolt</b>: it comes from your starting Withered Wand."
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "Town + Clearfell",
+   "at": "Level 2",
+   "items": [
+    {
+     "id": "n03",
+     "text": "Take Renly's quest gem, then loot the <b>Abandoned Stash</b> (Mysterious Campsite) for another."
+    },
+    {
+     "id": "n04",
+     "text": "Cut the 3 gems into <b>Skeletal Sniper</b>, <b>Flame Wall</b> and <b>Unearth</b>.",
+     "key": true,
+     "note": "Skeletal Sniper needs Spirit (90 at gem level 1). You start with none: see the next step."
+    },
+    {
+     "id": "n30",
+     "text": "Put a <b>Rattling Sceptre</b> in your off-hand: it gives <b>100 Spirit</b> (+ a free Skeletal Warrior). Then activate Skeletal Sniper.",
+     "key": true,
+     "note": "Maxroll lists it as a Witch starting weapon. Not in your bag or stash? Check Renly's shop. No sceptre yet: run Flame Wall + Unearth + Chaos Bolt and add the Sniper later."
+    },
+    {
+     "id": "n05",
+     "text": "Kill <b>Beira of the Rotten Pack</b>, eat the head: +10% cold res.",
+     "note": "Unearth the wolf corpses so she can't use them."
+    },
+    {
+     "id": "n06",
+     "text": "Grab the small supply caches in each zone, give them to <b>Varric</b>.",
+     "note": "League mechanic: this builds your troops."
+    },
+    {
+     "id": "n07",
+     "text": "Watch for boots with <b>10% movement speed</b>; transmute every pair."
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "Mud Burrow",
+   "at": "Level 3",
+   "items": [
+    {
+     "id": "n08",
+     "text": "Kill <b>The Devourer</b>: level-2 uncut gem → <b>Contagion</b>.",
+     "key": true
+    },
+    {
+     "id": "n09",
+     "text": "Portal to town: Renly's support → <b>Fire Attunement</b> on Skeletal Sniper."
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "title": "The Grelwood",
+   "at": "Level 3–5",
+   "items": [
+    {
+     "id": "n10",
+     "text": "Areagne's Hut: loot the cauldron for <b>Medium flasks</b>, kill Areagne for a support gem."
+    },
+    {
+     "id": "n11",
+     "text": "Link <b>Chain I → Chaos Bolt</b> and <b>Zenith I → Contagion</b>.",
+     "key": true
+    },
+    {
+     "id": "n12",
+     "opt": true,
+     "text": "Brambleghast: level-1 uncut gem."
+    },
+    {
+     "id": "n13",
+     "text": "Activate the Tree of Souls waypoint and the Grim Tangle waypoint."
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "title": "The Red Vale",
+   "at": "Level 5–6",
+   "items": [
+    {
+     "id": "n14",
+     "text": "Activate the 3 Rust Altars, kill <b>The Rust King</b>: level-3 uncut → <b>Essence Drain</b>.",
+     "key": true
+    },
+    {
+     "id": "n15",
+     "text": "Loot every weapon pile: a better wand or focus is likely."
+    },
+    {
+     "id": "n16",
+     "text": "Hand the 3 runes to Renly, then do the Tree of Souls step with Una."
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "title": "Level 6: the swap",
+   "at": "Open the gem panel (G)",
+   "items": [
+    {
+     "id": "n17",
+     "text": "<b>Essence Drain</b> + Chain I + Zenith I",
+     "key": true
+    },
+    {
+     "id": "n18",
+     "text": "<b>Contagion</b> + Rapid Casting I (move Zenith to Essence Drain)"
+    },
+    {
+     "id": "n19",
+     "text": "<b>Chaos Bolt</b> + Unleash (move Chain to Essence Drain)"
+    },
+    {
+     "id": "n20",
+     "text": "Keep Skeletal Sniper + Fire Attunement and Flame Wall. <b>Unearth</b> comes out."
+    },
+    {
+     "id": "n21",
+     "text": "Send Claude a photo of the gem panel."
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "title": "Grim Tangle + Cemetery of the Eternals",
+   "at": "Level 6–8",
+   "items": [
+    {
+     "id": "n22",
+     "opt": true,
+     "text": "The Rotten Druid: support gem."
+    },
+    {
+     "id": "n23",
+     "text": "Ancient Ruins sarcophagus: a guaranteed <b>ring</b>."
+    },
+    {
+     "id": "n24",
+     "text": "Mausoleum: kill <b>Draven</b>. Tomb: kill <b>Asinia</b>.",
+     "note": "Optional: Embattled Trove ambush in the Tomb = support gem."
+    },
+    {
+     "id": "n25",
+     "text": "Back in the Cemetery: kill <b>Lachlann of Endless Lament</b>."
+    }
+   ]
+  },
+  {
+   "id": "g8",
+   "title": "Hunting Grounds",
+   "at": "Level 8–10",
+   "items": [
+    {
+     "id": "n26",
+     "text": "Kill <b>The Crowbell</b>: +2 passive points.",
+     "key": true
+    },
+    {
+     "id": "n27",
+     "opt": true,
+     "text": "Dryadic Ritual (support gem), Ritual Site (level-4 uncut gem)."
+    },
+    {
+     "id": "n28",
+     "text": "Level 10: <b>Greater Life + Mana flasks</b> (drops, or Una for 80–500 gold)."
+    },
+    {
+     "id": "n29",
+     "text": "Send Claude photos: character sheet (C), gems (G), passive tree (P)."
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "s1",
+   "title": "Level 1–2",
+   "gems": [
+    {
+     "sk": "Chaos Bolt",
+     "sup": [],
+     "why": "From the Withered Wand. Finishes things, stacks Wither."
+    },
+    {
+     "sk": "Flame Wall",
+     "sup": [],
+     "why": "Pack clear, and the fuse for Gas Arrow."
+    },
+    {
+     "sk": "Unearth",
+     "sup": [],
+     "why": "Pack clear, turns corpses into bone minions."
+    },
+    {
+     "sk": "Skeletal Sniper",
+     "sup": [],
+     "why": "Command: Gas Arrow on bosses and rares. Needs Spirit: Rattling Sceptre in the off-hand."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Level 3–5",
+   "gems": [
+    {
+     "sk": "Chaos Bolt",
+     "sup": [
+      "Chain I"
+     ],
+     "why": ""
+    },
+    {
+     "sk": "Contagion",
+     "sup": [
+      "Zenith I"
+     ],
+     "why": "From the Devourer."
+    },
+    {
+     "sk": "Skeletal Sniper",
+     "sup": [
+      "Fire Attunement"
+     ],
+     "why": "Renly's support reward."
+    },
+    {
+     "sk": "Flame Wall",
+     "sup": [],
+     "why": ""
+    },
+    {
+     "sk": "Unearth",
+     "sup": [],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Level 6–14",
+   "gems": [
+    {
+     "sk": "Essence Drain",
+     "sup": [
+      "Chain I",
+      "Zenith I"
+     ],
+     "why": "Main skill: clear + single target."
+    },
+    {
+     "sk": "Contagion",
+     "sup": [
+      "Rapid Casting I"
+     ],
+     "why": "Cast first: spreads Essence Drain when things die."
+    },
+    {
+     "sk": "Chaos Bolt",
+     "sup": [
+      "Unleash"
+     ],
+     "why": "Boss Wither stacks."
+    },
+    {
+     "sk": "Skeletal Sniper",
+     "sup": [
+      "Fire Attunement"
+     ],
+     "why": "Keep for the Gas Arrow burst."
+    },
+    {
+     "sk": "Flame Wall",
+     "sup": [],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "End of Act 1",
+   "gems": [
+    {
+     "sk": "Essence Drain",
+     "sup": [
+      "Chain I",
+      "Zenith I"
+     ],
+     "why": "Bosses: Swift Affliction I instead of Chain I."
+    },
+    {
+     "sk": "Contagion",
+     "sup": [
+      "Rapid Casting I",
+      "Magnified Area I"
+     ],
+     "why": ""
+    },
+    {
+     "sk": "Chaos Bolt",
+     "sup": [
+      "Unleash"
+     ],
+     "why": ""
+    },
+    {
+     "sk": "Withering Presence",
+     "sup": [
+      "Prolonged Duration I"
+     ],
+     "why": "Spirit gem from the Gembloom Skull (Freythorn)."
+    },
+    {
+     "sk": "Skeletal Sniper + Flame Wall",
+     "sup": [
+      "Fire Attunement"
+     ],
+     "why": "Optional by now."
+    }
+   ]
+  }
+ ],
+ "combos": [
+  "<b>Packs (6+):</b> Contagion first, then Essence Drain into the pack. Pull packs together. 1–2 enemies: Essence Drain alone (it chains).",
+  "<b>Bosses (6+):</b> Essence Drain + Contagion → spam Chaos Bolt for Wither (each stack = 5% more DoT taken, up to 10) → re-apply Essence Drain.",
+  "<b>Burst:</b> Flame Wall on the boss, then Command: Gas Arrow. Fire sets off the gas. Gas Arrow got a big 1.0 buff (4 s cooldown).",
+  "<b>Zenith:</b> 30% more damage above 90% mana. Drink the mana flask before a big Essence Drain cast."
+ ],
+ "spent": 0,
+ "tree": [
+  {
+   "n": "1–4",
+   "name": "Spell Damage ×4",
+   "d": "8–10% spell damage each",
+   "notable": false
+  },
+  {
+   "n": "5",
+   "name": "Raw Power",
+   "d": "20% spell damage, +10 Int",
+   "notable": true
+  },
+  {
+   "n": "6",
+   "name": "Elemental Damage",
+   "d": "",
+   "notable": false
+  },
+  {
+   "n": "7",
+   "name": "Infused Spell Damage",
+   "d": "",
+   "notable": false
+  },
+  {
+   "n": "8",
+   "name": "Principal Infusion",
+   "d": "Infusions last longer, remnants picked up from further away",
+   "notable": true
+  },
+  {
+   "n": "9",
+   "name": "Infused Spell Damage",
+   "d": "",
+   "notable": false
+  },
+  {
+   "n": "10",
+   "name": "Elemental Damage",
+   "d": "",
+   "notable": false
+  },
+  {
+   "n": "11–12",
+   "name": "+5 Attribute ×2",
+   "d": "One Strength (Fire Attunement), one Dexterity (Chain I)",
+   "notable": false
+  },
+  {
+   "n": "13–15",
+   "name": "Spell Damage ×3",
+   "d": "",
+   "notable": false
+  },
+  {
+   "n": "16",
+   "name": "Potent Incantation",
+   "d": "30% spell damage, 5% less cast speed",
+   "notable": true
+  },
+  {
+   "n": "17+",
+   "name": "Chaos Damage and Duration ×3 → Lingering Horror",
+   "d": "Then Eldritch Empowerment + energy shield: Melding, Dampening Shield, Void",
+   "notable": false
+  }
+ ],
+ "gear": [
+  [
+   "Weapon",
+   "",
+   "Withered Wand: +1 chaos or spell skills, spell/chaos damage"
+  ],
+  [
+   "Off-hand",
+   "",
+   "Rattling Sceptre (100 Spirit for Skeletal Sniper) until a focus with +1 spell skills or spell damage beats it"
+  ],
+  [
+   "Helmet",
+   "",
+   "Energy shield"
+  ],
+  [
+   "Body",
+   "",
+   "Energy shield (biggest ES slot)"
+  ],
+  [
+   "Gloves",
+   "",
+   ""
+  ],
+  [
+   "Boots",
+   "",
+   "10% movement speed first"
+  ],
+  [
+   "Belt",
+   "",
+   ""
+  ],
+  [
+   "Amulet",
+   "",
+   "Attribute amulet is fine"
+  ],
+  [
+   "Ring 1",
+   "",
+   "Ruby ring around level 8"
+  ],
+  [
+   "Ring 2",
+   "",
+   "Sapphire ring from level 12 (cold res)"
+  ],
+  [
+   "Flasks",
+   "",
+   "Medium at 4, Greater at 10"
+  ],
+  [
+   "Charms",
+   "",
+   "Stone charm (stops stun-locks)"
+  ]
+ ],
+ "res": [
+  [
+   "Fire",
+   null,
+   "var(--fire)"
+  ],
+  [
+   "Cold",
+   10,
+   "var(--cold)"
+  ],
+  [
+   "Lightning",
+   null,
+   "var(--light)"
+  ],
+  [
+   "Chaos",
+   null,
+   "var(--chaos)"
+  ]
+ ],
+ "resNote": "Cold 10% assumes you've eaten Beira's head. Aim for 30–40% cold before Count Geonor at the end of Act 1.",
+ "regex": "\"\\d+% i.+mov|d Spell D|os D|ell s|Lif|m En|red w\"",
+ "lookFor": [
+  "Paste the regex below into every vendor's search box: it lights up movement speed, spell/chaos damage, +skill levels, life, energy shield and Withered Wands.",
+  "Transmute and augment white Withered Wands, foci and boots.",
+  "Trade league: don't spend Exalted, Chaos or Divine orbs on leveling gear."
+ ],
+ "tips": [
+  "Cut a gem you can't use yet? In 1.0 the <b>Hooded One</b> can turn a skill or support gem back into an uncut gem of the same level, for gold.",
+  "Spirit: the Rattling Sceptre gives 100. Swapping it for a focus later turns the Sniper off; the Gembloom Skull (+30 Spirit, Freythorn) then runs Withering Presence.",
+  "Early Essence Drain is a bit weaker in 1.0 than last league; it scales harder later. The Flame Wall + Gas Arrow combo carries Act 1 bosses.",
+  "Ascendancy comes in Act 2: first pick is <b>Eldritch Empowerment</b> (30% more spell damage, costs a bit of ES per cast). Start wearing ES gear before then.",
+  "Level 25: put a Chiming Staff in weapon set 2 for Sigil of Power.",
+  "Act 1 end: take the Sapphire charm from Finn for Count Geonor."
+ ],
+ "photos": [
+  "Character sheet (C): life, ES, mana, spirit, resistances",
+  "Skill gems (G): all skills and supports",
+  "Passive tree (P): zoomed so node names are readable",
+  "Any item you're unsure about (hold Alt for mod details)"
+ ],
+ "links": [
+  [
+   "Maxroll leveling planner (havoc, 1.0)",
+   "https://maxroll.gg/poe2/planner/0638i0g5"
+  ],
+  [
+   "Maxroll ED Lich leveling guide (text still 0.5)",
+   "https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide"
+  ],
+  [
+   "Maxroll 1.0 league start leveling guide",
+   "https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide"
+  ],
+  [
+   "DEADRABB1T ED Contagion Lich (Mobalytics)",
+   "https://mobalytics.gg/poe-2/builds/ed-contagion-lich-deadrabb1t"
+  ],
+  [
+   "1.0 patch notes (Maxroll)",
+   "https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes"
+  ]
+ ]
 }
 </script>
 

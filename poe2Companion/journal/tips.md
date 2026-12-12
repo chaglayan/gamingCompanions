@@ -18,6 +18,8 @@
 - Act 1 bosses: Flame Wall + Skeletal Sniper's Command: Gas Arrow (1.0 buff: much more damage, 4 s cooldown).
 - Early ED is a bit weaker in 1.0, scales harder later. Wither (Chaos Bolt) = 5% more DoT taken per stack, up to 10.
 - Zenith: 30% more damage above 90% mana.
+- Skeletal Sniper needs Spirit (90 at gem lvl 1, less at higher levels): Rattling Sceptre off-hand = 100 Spirit. (Player hit this on 12 Dec.)
+- 1.0: the Hooded One reshapes a cut gem back into an uncut gem of the same level, for gold.
 
 ## Conquerors of Wraeclast (league mechanic)
 - Recruit troops at campaign points of interest, fight big battles from the front line; battle bosses drop Treasury keys.

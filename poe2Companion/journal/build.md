@@ -20,7 +20,7 @@
 | Lvl | Where | Do |
 |---|---|---|
 | 1 | Riverbank | Kill the Bloated Miller. **Chaos Bolt** comes from the starting Withered Wand. |
-| 2 | Town + Clearfell | Gems from Miller, Renly's reward and the **Abandoned Stash** (Mysterious Campsite) → **Skeletal Sniper, Flame Wall, Unearth**. **Beira** = +10% cold res (Unearth her wolf corpses so she can't use them). |
+| 2 | Town + Clearfell | Gems from Miller, Renly's reward and the **Abandoned Stash** (Mysterious Campsite) → **Skeletal Sniper, Flame Wall, Unearth**. Sniper reserves **90 Spirit** (gem lvl 1): wear a **Rattling Sceptre** off-hand (**100 Spirit**, grants Skeletal Warrior; Maxroll lists it as a starting weapon, else Renly's shop). **Beira** = +10% cold res (Unearth her wolf corpses so she can't use them). |
 | 3 | Mud Burrow | **Devourer** → lvl-2 uncut → **Contagion**. Renly's support reward → **Fire Attunement** on Sniper. |
 | 3–5 | Grelwood | **Areagne's Hut**: cauldron = Medium flasks, kill Areagne = support. Add **Chain I → Chaos Bolt**, **Zenith I → Contagion**. Brambleghast (lvl-1 uncut) optional. |
 | 5–6 | Red Vale | 3 Rust Altars + **Rust King** → lvl-3 uncut → **Essence Drain**. Loot every weapon pile (all lvl-5 bases). |
@@ -74,7 +74,7 @@ Supports need a bit of Str (Fire Attunement) and Dex (Chain I): that's what the 
 ### Gear to 10
 - **Boots: 10% movement speed** ASAP (transmute + augment every pair of boots).
 - **Wand:** keep a **Withered Wand** (it gives Chaos Bolt). Want **+1 chaos skills** (item level 2+), **+1 spell skills** (ilvl 5+) or spell/chaos damage. Transmute + augment them.
-- **Focus** off-hand: +1 spell skills from ilvl 10, or spell damage. Check caster vendors every town visit.
+- **Off-hand:** Rattling Sceptre (100 Spirit) while running the Sniper; switch to a **Focus** (+1 spell skills from ilvl 10, spell damage) when one clearly beats it. That turns the Sniper off.
 - **Flasks:** Medium at lvl 4 (Grelwood cauldron), Greater at lvl 10. "of the Foliage" (charges/sec) is great.
 - **Rings/amulet:** Ruby ring ~lvl 8, attribute amulets. **Stone charm** stops stun-locks.
 - **ES gear** for Eldritch Empowerment later: body + helmet first.
