@@ -14,3 +14,4 @@
 | 2026-12-12 | Player: Skeletal Sniper asks 90 Spirit, has none. Fix: Rattling Sceptre off-hand (100 Spirit) as in Maxroll's plan; I'd left it out. Page + build.md updated. |
 | 2026-12-12 | Photo: player in Clearfell, off-hand = **Deathrattle** unique Twig Focus (13% more spell dmg, +11 ES, +8 Int, 20% ES recharge on kill) instead of the Rattling Sceptre. Advice: keep the focus, Skeletal Sniper optional (sceptre swap for a hard boss only). Page updated. |
 | 2026-12-12 | First support from Renly → **Chain I on Chaos Bolt** (no Sniper, so Fire Attunement skipped). Page: Skills tab became **Gems** tab: do-now card, current gems, checklist of every uncut gem source to lvl 10 (`gm01`–`gm15`), setups by level, gem basics. |
+| 2026-12-12 | Photo: Varric army screen, 7 Ezomyte Cleavers (power 6 each = 42, cost 113), Forest Outpost enemy 96. Told player to go (normal first battle). Added Act 1 army battles card to the page. |

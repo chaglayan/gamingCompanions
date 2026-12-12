@@ -22,6 +22,8 @@
 - 1.0: the Hooded One reshapes a cut gem back into an uncut gem of the same level, for gold.
 
 ## Conquerors of Wraeclast (league mechanic)
+- Army (told 12 Dec): Forest Outpost is battle 1 (enemy 96 power vs starting 7 Ezomyte Cleavers × 6 = 42; that's expected, you fight too: kill Sharpshooters/back line, then Tormund). Dead troops are gone. Supplies from guarded caches; recruits cost gold.
+- Act 1 battle order: Forest Outpost → Corrupted Hamlet → Threatened Village (defence) → Ogham Prison; plus Crimson Cemetery after the Reforging Hammer (Mausoleum Blood Basin quest). Knight's Sword → Knight's Grave (Cemetery) = Orb of Alchemy + recruits.
 - Recruit troops at campaign points of interest, fight big battles from the front line; battle bosses drop Treasury keys.
 - Endgame stronghold for 1 of 3 factions; up to 3 commanders run maps for you.
 - Faction war over 100+ Atlas castles (rarity bonus + special maps).
