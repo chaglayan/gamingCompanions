@@ -11,6 +11,9 @@
 - Wands/staves/foci lost spell levels and spell-damage prefixes.
 - Twister, Grim Pillars, Ice Shot nerfed; Djinn (Disciple) hurt by Muster/Archon changes.
 
+- GGG rarely nerfs builds mid-league unless a bug/exploit is involved (player knows this; don't over-warn about nerf risk).
+- Impale: capped at 20 stacks; hits that can Impale never extract. Freeze can be consumed 1× normal/magic, 2× rare, 3× unique.
+
 ## Conquerors of Wraeclast (league mechanic)
 - Recruit troops at campaign points of interest, fight big battles from the front line; battle bosses drop Treasury keys.
 - Endgame stronghold for 1 of 3 factions; up to 3 commanders run maps for you.
