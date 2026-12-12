@@ -50,6 +50,12 @@
 - Melee lost fixed attack times; more skills let you move while attacking. Supports rebalanced; elemental Penetration merged into one gem.
 - Death summary screen after you die (damage by type, attacker, time).
 
+## Launch-week status (12 Dec)
+- Live since 11 Dec 11:00 PST; Steam peak **573,331** players on day 1.
+- Hotfixes 11 Dec (13:10, 16:40, 20:40): crash fixes, **Earthquake aftershocks** dealing no damage, **Ravenous Swarm** disabling itself, Commander spoils window, castle auto-navigation, Ogham Prison boss arena lock. PS5 couch co-op temporarily disabled. Tracker: [poe-vault hotfix tracker](https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker).
+- Day-1 poe.ninja (7,354 SC chars, unascended counted as base class): Duelist 9.3%, **Infiltrator 8.7%**, **Master at Arms 7.8%**, Shadow 6.6%, Deadeye 5.7%, Acolyte of Chayula 5.6%, Infernalist 5.4%, Tactician 5.0%. Top-1000 ladder (fast levelers): Deadeye 18%, Martial Artist 12–14%, Tactician 9%.
+- Other 1.0 bits: **6 charm slots** (was 3), Bleed damage doubled, Forgemaster's Bench (quality cap 50%), 22 campaign league battles.
+
 ## League: Conquerors of Wraeclast
 - **Campaign:** 70+ points of interest to recruit troops, 20+ battles (up to 1,000 v 1,000). You place troops in rows and fight at the front; kill their strongest units. Every battle boss drops a Treasury key.
 - **Endgame:** build a **stronghold** for one of 3 factions (Karui / Ezomyte / Maraketh), 20+ buildings each. Up to **3 commanders** run maps for you with troops + Waystones (like Settlers shipping).

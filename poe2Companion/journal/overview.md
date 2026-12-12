@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | Name | _not created yet_ |
-| Class / Ascendancy | _undecided_. Leading pick (v2, 11 Dec): **Plants Lich** (Witch); alt **Knight + Squire**. See `../guides/starter-picks-1.0.md` |
+| Class / Ascendancy | _undecided_. Leading pick (v3, 12 Dec): **ED + Contagion Lich** (Witch), plants later if proven; alt **Knight + Squire**. See `../guides/starter-picks-1.0.md` |
 | Level | – |
 | Campaign / Atlas | – |
 | Currency | – |
@@ -46,5 +46,6 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Final pick: Plants Lich (recommended), ED Lich, Knight Squire or Shadow?
+- Started playing yet? Which character? (ask 12 Dec)
+- Final pick: ED Contagion Lich (recommended), Plants Lich, Knight Squire or Shadow?
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)

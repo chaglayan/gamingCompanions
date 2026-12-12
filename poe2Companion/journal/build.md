@@ -1,6 +1,6 @@
 # Build
 
-> Fill in once a starter is chosen. Candidates + reasoning: `../guides/starter-picks-1.0.md` (recommended v2: **Plants Lich**, plan B ED Contagion on the same Lich).
+> Fill in once a starter is chosen. Candidates + reasoning: `../guides/starter-picks-1.0.md` (recommended v3: **ED + Contagion Lich**, plants later on the same Lich if 1.0 proves them).
 
 ## Summary
 | | |
