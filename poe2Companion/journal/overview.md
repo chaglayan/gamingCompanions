@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | Name | _not created yet_ |
-| Class / Ascendancy | _undecided_. **Chosen (12 Dec): Trap Infiltrator** (Shadow); backup ED + Contagion Lich. See `../guides/starter-picks-1.0.md` |
+| Class / Ascendancy | _undecided_. **Leaning (12 Dec, latest): start Witch: ED + Contagion Lich**, then experiment with Infiltrator / Shadow. Not confirmed. See `../guides/starter-picks-1.0.md` |
 | Level | – |
 | Campaign / Atlas | – |
 | Currency | – |

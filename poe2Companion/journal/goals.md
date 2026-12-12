@@ -3,7 +3,7 @@
 ## Before launch (now → 11 Dec 2026, 11:00 PST / 19:00 UTC)
 - [x] Patch notes read; `../guides/league-1.0.md` refreshed (10 Dec).
 - [x] Mode: **Softcore trade**.
-- [x] Pick starter: **Trap Infiltrator** (backup ED Contagion Lich). See `../guides/starter-picks-1.0.md`.
+- [ ] Confirm starter: leaning **ED Contagion Lich** first, Infiltrator as experiment (both plans in `build.md`). See `../guides/starter-picks-1.0.md`.
 - [ ] Open the chosen Mobalytics guide on the phone/2nd screen; save the link in `build.md`.
 - [ ] Pre-download (~150 GB), update FilterBlade loot filter + PoB.
 

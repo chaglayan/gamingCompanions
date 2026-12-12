@@ -13,7 +13,11 @@
 - Shadow: Infiltrator is the most-played ascendancy on poe.ninja. Ventrua dropped Infiltrator for **Chayula Monk traps** ("playable, not OP; most bosses need two Freezes").
 - **Master at Arms** surprised: 3rd on poe.ninja day 1, tied 1st in Hardcore with Infernalist.
 
-## Final (12 Dec): **Trap Infiltrator** main, ED Contagion Lich backup
+## Latest (12 Dec, evening): player leaning to **start Witch (ED Contagion Lich), experiment with Infiltrator / Shadow later**
+- Full Lich plan added to `../journal/build.md` (Plan A). Infiltrator plan kept as Plan B.
+- Caveat: alts usually stall, so the first character is likely the endgame one.
+
+## Earlier (12 Dec): **Trap Infiltrator** main, ED Contagion Lich backup
 - Player: softcore trade (not SSF/HC), fast play OK, wants mapping then bossing.
 - Infiltrator wins on **bossing burst** (Concussive on Frozen, Cluster Trap Impale) and creator support (Fubgun, Palsteron, aer0plane, Gosu). Lich is calmer/tankier but slower to kill bosses.
 - Nerf worry dropped: GGG generally doesn't nerf builds mid-league unless a bug or exploit is involved (player's point, correct).

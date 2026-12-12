@@ -1,7 +1,55 @@
 # Build
 
-> **Chosen 2026-12-12: Trap Infiltrator (Shadow)**, unless the player says otherwise. Backup: ED + Contagion Lich (Witch). Reasoning: `../guides/starter-picks-1.0.md`.
+> **12 Dec (latest): leaning to start the Witch (ED + Contagion Lich), then try Infiltrator / Shadow as the experiment.** Not confirmed yet. Both plans below: Lich first, Infiltrator second. Reasoning: `../guides/starter-picks-1.0.md`.
 > Status: **plan only**: character not created / no photos yet. Numbers below are from pre-launch plans + PoE2DB gem data; check in-game tooltips.
+
+# Plan A: ED + Contagion Lich (Witch)
+
+| | |
+|---|---|
+| Guide | **DEADRABB1T [1.0] ED Contagion Lich League Starter** (Mobalytics, updated 11 Dec): leveling, early mapping, low-life and full-life endgame |
+| Reference | Maxroll Essence Drain Lich (+ leveling guide) by havoc: **still 0.5.5** (4 Sep), so use it for ideas, not numbers |
+| Planner link | _player to paste_ |
+| Playstyle | Contagion on a pack → Essence Drain → move on, let it tick. Bosses: stack debuffs, Despair, Dark Effigy, later Soul Extraction |
+| Defence | Energy Shield. Endgame: **low life** + Eternal Life + Soulless Form |
+
+## Skills
+| Skill | Role |
+|---|---|
+| Essence Drain | Main single target + DoT source (supports in 0.5.5: Chain, Zenith, Swift Affliction for bosses) |
+| Contagion | Spreads Essence Drain's DoT on death (1.0: only *poison* spread nerfed; also applies **Decay**) |
+| Soul Extraction (new) | Consumes Decay for a big burst: endgame boss button |
+| Despair | Curse: −chaos res |
+| Dark Effigy | Totem firing at DoT'd enemies (1.0: **70% cheaper mana**) |
+| Blasphemy + Temporal Chains | Mid-campaign: slows everything near you, DoTs last longer |
+| Ravenous Swarm | Persistent buff, poisons for single target (bug where it turned itself off fixed 11 Dec) |
+| Convalescence | Persistent: instant ES recharge window |
+| Sigil of Power | From a Chiming Staff in weapon set 2 (lvl 25+ caster vendors) |
+| Early: Unearth, Volcano / Entangle | Before Essence Drain (DEADRABB1T: Contagion + Entangle clear, Volcano single target in Act 1) |
+
+Spirit: Blasphemy, then Convalescence + Ravenous Swarm need about +50 Spirit total from amulet + body armour.
+
+## Ascendancy order (0.5.5 Maxroll; check DEADRABB1T 1.0)
+1. **Eldritch Empowerment**: spells deal 30% more damage, each cast sacrifices 5% of max ES
+2. **Soulless Form**: mana regen from max Life; 10% of damage bypasses ES
+3. **Eternal Life**: can't lose Life while you have ES → with Soulless Form ≈ 10% less damage taken; enables low life (Execute III, Tecrod's Gaze)
+4. **Crystalline Phylactery**: extra jewel socket with double values (spells cost 50% more mana with 0 ES)
+- Other nodes: Necromantic Conduit / Blackened Heart (Unholy Might, 30% of damage as extra chaos, scales with mana), Price of Power, Incessant Cacophony (+1 curse, infinite duration), Rupture the Soul (kills explode).
+- **Abyssal Lich** later: bring Kulemak's Invitation to the Well of Souls, beat the Vessel of Kulemak → some nodes change (e.g. Price of Power → Steward of Kulemak).
+
+## Gear
+- Campaign: wands / focus / amulet with **+ levels to Chaos / Spell / Projectile skills** (wands cap at +3 all-spell in 1.0). Vendors + gambling.
+- Maps: big ES, capped res, **a jewel with "Recover % of max Mana on Kill"** (mana sustain is the weak spot).
+- Low life: get **Atziri's Disdain** after Eternal Life. Drop life in the hideout first; *Eternal Life stops Life recovery*. Mask of the Stitched Demon temporarily disables ES to heal back up.
+- Aspirational (0.5.5 list): corrupted Atziri's Disdain, Headhunter, Spirit of the Stag, Ingenuity belt, Snakepit (+1 chain).
+
+## Lich alternatives (same ascendancy)
+- **Minion Army Lich** (Maxroll, Helm Breaker, 1.0-tagged, 12 Dec, still "being updated"): Raging Spirits, Arsonists, Vaal Guard Spectres after Act 3, Eternal Life + ES + block.
+- **Plants Lich**: unproven in 1.0 (lost Blindside, Branching Fissures, Malignant Growth Blind).
+
+---
+
+# Plan B: Trap Infiltrator (Shadow)
 
 ## Summary
 | | |
@@ -62,6 +110,3 @@ Spirit: **Herald of Ice** (30). Later Blasphemy + curse.
 - Heralds working with traps: expected (traps are attacks), confirm in game.
 - Endgame (Fubgun's dagger swap) is unfinished: revisit ~18 Dec with poe.ninja.
 
----
-## Backup: ED + Contagion Lich (Witch)
-DEADRABB1T [1.0] ED Contagion (Mobalytics). Calm DoT, tanky, mana is the pain point, weaker burst on bosses. Plants Lich later if 1.0 proves it.
