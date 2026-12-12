@@ -21,8 +21,8 @@
 |---|---|---|
 | 1 | Riverbank | Kill the Bloated Miller. **Chaos Bolt** comes from the starting Withered Wand. |
 | 2 | Town + Clearfell | Gems from Miller, Renly's reward and the **Abandoned Stash** (Mysterious Campsite) → **Skeletal Sniper, Flame Wall, Unearth**. Sniper reserves **90 Spirit** (gem lvl 1): wear a **Rattling Sceptre** off-hand (**100 Spirit**, grants Skeletal Warrior; Maxroll lists it as a starting weapon, else Renly's shop). **Beira** = +10% cold res (Unearth her wolf corpses so she can't use them). |
-| 3 | Mud Burrow | **Devourer** → lvl-2 uncut → **Contagion**. Renly's support reward → **Fire Attunement** on Sniper. |
-| 3–5 | Grelwood | **Areagne's Hut**: cauldron = Medium flasks, kill Areagne = support. Add **Chain I → Chaos Bolt**, **Zenith I → Contagion**. Brambleghast (lvl-1 uncut) optional. |
+| 3 | Mud Burrow | **Devourer** → lvl-2 uncut → **Contagion**. Renly's support reward → **Chain I** on Chaos Bolt (player uses the Deathrattle focus, no Sniper; planner had Fire Attunement on Sniper here). |
+| 3–5 | Grelwood | **Areagne's Hut**: cauldron = Medium flasks, kill Areagne = support → **Zenith I → Contagion**. Brambleghast (lvl-1 uncut) optional. |
 | 5–6 | Red Vale | 3 Rust Altars + **Rust King** → lvl-3 uncut → **Essence Drain**. Loot every weapon pile (all lvl-5 bases). |
 | **6** | **Swap** | See "From level 6" below. Unearth goes. |
 | 6–8 | Grim Tangle → Cemetery | Rotten Druid (support, opt). Ancient Ruins sarcophagus = ring. Draven, Asinia (Embattled Trove = support), Lachlann. |

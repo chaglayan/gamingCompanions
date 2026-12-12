@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PoE2 Lich journal</title>
-<meta name="claude:search" content="A dark, phone-first companion journal for a Path of Exile 2 Witch leveling as a Lich with Essence Drain and Contagion. It has a ticked step-by-step route for the current level range, skill gem and support setups by level, the passive tree order, gear and resistance targets, and tips. Like a game build guide crossed with a session checklist.">
+<meta name="claude:search" content="A dark, phone-first companion journal for a Path of Exile 2 Witch leveling as a Lich with Essence Drain and Contagion. It has a ticked step-by-step route for the current level range, a gem checklist (where each uncut gem comes from, what to cut, where to socket it), skill and support setups by level, the passive tree order, gear and resistance targets, and tips. Like a game build guide crossed with a session checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -71,6 +71,7 @@ ul.checks{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .check.done .txt{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(165,156,178,.6)}
 .check.key .txt b{color:var(--acc)}
 .note{display:block;font-size:14px;color:var(--muted)}
+.check .txt b{white-space:nowrap}
 .opt{font-size:13px;color:var(--vio);font-weight:700;margin-right:4px}
 
 .setup{display:grid;gap:8px}
@@ -123,7 +124,7 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
 
 <script type="application/json" id="journal-data">
 {
- "updated": "12 Dec 2026",
+ "updated": "12 Dec 2026, evening",
  "char": {
   "name": "Lich",
   "nameNote": "name not sent yet",
@@ -245,7 +246,8 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
     },
     {
      "id": "n09",
-     "text": "Portal to town: Renly's support → <b>Fire Attunement</b> on Skeletal Sniper."
+     "text": "Portal to town: Renly's support → cut <b>Chain I</b>, socket it into <b>Chaos Bolt</b>.",
+     "note": "It moves to Essence Drain at level 6."
     }
    ]
   },
@@ -260,8 +262,9 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
     },
     {
      "id": "n11",
-     "text": "Link <b>Chain I → Chaos Bolt</b> and <b>Zenith I → Contagion</b>.",
-     "key": true
+     "text": "Areagne's support → cut <b>Zenith I</b>, socket it into <b>Contagion</b>.",
+     "key": true,
+     "note": "It moves to Essence Drain at level 6."
     },
     {
      "id": "n12",
@@ -419,13 +422,6 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
      "why": "From the Devourer."
     },
     {
-     "sk": "Skeletal Sniper",
-     "sup": [
-      "Fire Attunement"
-     ],
-     "why": "Renly's support reward."
-    },
-    {
      "sk": "Flame Wall",
      "sup": [],
      "why": ""
@@ -434,6 +430,11 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
      "sk": "Unearth",
      "sup": [],
      "why": ""
+    },
+    {
+     "sk": "Skeletal Sniper",
+     "sup": [],
+     "why": "Optional: only with a Rattling Sceptre (Spirit)."
     }
    ]
   },
@@ -465,10 +466,8 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
     },
     {
      "sk": "Skeletal Sniper",
-     "sup": [
-      "Fire Attunement"
-     ],
-     "why": "Keep for the Gas Arrow burst."
+     "sup": [],
+     "why": "Optional: only with a Rattling Sceptre. Fire Attunement goes here if you run it."
     },
     {
      "sk": "Flame Wall",
@@ -722,6 +721,163 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
    "1.0 patch notes (Maxroll)",
    "https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes"
   ]
+ ],
+ "gemNow": [
+  "Renly's support: cut <b>Chain I</b> and put it in <b>Chaos Bolt</b> (press G, drag it into a support slot under Chaos Bolt).",
+  "Got the Devourer's <b>level-2 uncut skill gem</b> too? Cut it into <b>Contagion</b>.",
+  "Skeletal Sniper can't run (no Spirit with Deathrattle). Leave it, or reshape it at the Hooded One into an uncut gem for later."
+ ],
+ "myGems": [
+  {
+   "sk": "Chaos Bolt",
+   "sup": [
+    "Chain I (now)"
+   ],
+   "why": "From the Withered Wand."
+  },
+  {
+   "sk": "Flame Wall",
+   "sup": [],
+   "why": "Main pack clear until level 6."
+  },
+  {
+   "sk": "Unearth",
+   "sup": [],
+   "why": "Pack clear. Comes out at level 6."
+  },
+  {
+   "sk": "Contagion",
+   "sup": [],
+   "why": "If you've cut it from the Devourer's gem."
+  },
+  {
+   "sk": "Skeletal Sniper",
+   "sup": [],
+   "why": "Inactive: needs 90 Spirit (Rattling Sceptre)."
+  }
+ ],
+ "myGemsNote": "From your messages, not a photo yet. Send the gem panel (G) and I'll fix this list.",
+ "gemList": [
+  {
+   "id": "gm01",
+   "kind": "Skill",
+   "from": "Bloated Miller (Riverbank)",
+   "cut": "Flame Wall",
+   "use": "Own skill"
+  },
+  {
+   "id": "gm02",
+   "kind": "Skill",
+   "from": "Renly's quest reward",
+   "cut": "Unearth",
+   "use": "Own skill"
+  },
+  {
+   "id": "gm03",
+   "kind": "Skill",
+   "from": "Abandoned Stash (Clearfell)",
+   "cut": "Skeletal Sniper",
+   "use": "Needs a sceptre for Spirit: leave it for now"
+  },
+  {
+   "id": "gm04",
+   "kind": "Skill lvl 2",
+   "from": "The Devourer (Mud Burrow)",
+   "cut": "Contagion",
+   "use": "Own skill. Cast it on packs, then hit them"
+  },
+  {
+   "id": "gm05",
+   "kind": "Support",
+   "from": "Renly, after the Devourer",
+   "cut": "Chain I",
+   "use": "Chaos Bolt → Essence Drain at 6",
+   "key": true
+  },
+  {
+   "id": "gm06",
+   "kind": "Support",
+   "from": "Areagne (Grelwood, Witch Hut)",
+   "cut": "Zenith I",
+   "use": "Contagion → Essence Drain at 6",
+   "key": true
+  },
+  {
+   "id": "gm07",
+   "kind": "Skill",
+   "from": "Brambleghast (Grelwood)",
+   "cut": "Spare",
+   "use": "Contagion if you still don't have it",
+   "opt": true
+  },
+  {
+   "id": "gm08",
+   "kind": "Skill lvl 3",
+   "from": "The Rust King (Red Vale)",
+   "cut": "Essence Drain",
+   "use": "Main skill from level 6",
+   "key": true
+  },
+  {
+   "id": "gm09",
+   "kind": "Support",
+   "from": "Rotten Druid (Grim Tangle)",
+   "cut": "Rapid Casting I",
+   "use": "Contagion (level 6)",
+   "opt": true
+  },
+  {
+   "id": "gm10",
+   "kind": "Support",
+   "from": "Embattled Trove (Tomb of the Consort)",
+   "cut": "Unleash",
+   "use": "Chaos Bolt (level 6)",
+   "opt": true
+  },
+  {
+   "id": "gm11",
+   "kind": "Support",
+   "from": "Dryadic Ritual (Hunting Grounds)",
+   "cut": "Magnified Area I",
+   "use": "Contagion",
+   "opt": true
+  },
+  {
+   "id": "gm12",
+   "kind": "Skill lvl 4",
+   "from": "Ritual Site (Hunting Grounds)",
+   "cut": "Level up Essence Drain",
+   "use": "Essence Drain → gem level 4",
+   "opt": true
+  },
+  {
+   "id": "gm13",
+   "kind": "Spirit",
+   "from": "Gembloom Skull (Freythorn)",
+   "cut": "Withering Presence",
+   "use": "Aura: enemies near you get Withered"
+  },
+  {
+   "id": "gm14",
+   "kind": "Support",
+   "from": "Next support you find",
+   "cut": "Prolonged Duration I",
+   "use": "Withering Presence"
+  },
+  {
+   "id": "gm15",
+   "kind": "Skill lvl 5",
+   "from": "Leitis (after the Executioner)",
+   "cut": "Level up Essence Drain",
+   "use": "Essence Drain → gem level 5"
+  }
+ ],
+ "gemRules": [
+  "A higher-level <b>uncut skill gem</b> can also level up a gem you already have. From level 6, every new level goes into <b>Essence Drain</b> first.",
+  "Uncut <b>support</b> gems also drop at random: cut the next support on the list above.",
+  "Support grey or won't socket? Check its attribute need (Chain I wants Dex). The two +5 attribute nodes in the tree fix that.",
+  "Each skill starts with 2 support slots. Lesser Jeweller's Orbs (Act 2–3) add a 3rd: Essence Drain gets it first.",
+  "1.0: the <b>Hooded One</b> turns a cut gem back into an uncut gem of the same level, for gold."
  ]
 }
 </script>
@@ -755,7 +911,7 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
 
   const TABS = [
     {id:'now', label:'Now'},
-    {id:'skills', label:'Skills'},
+    {id:'gems', label:'Gems'},
     {id:'tree', label:'Passive tree'},
     {id:'gear', label:'Gear'},
     {id:'tips', label:'Tips & links'}
@@ -782,16 +938,33 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
     return l < 3 ? 's1' : l < 6 ? 's2' : 's3';
   }
 
-  function renderSkills() {
+  function gemCard(g) {
+    return '<div class="gem"><span class="sk">' + esc(g.sk) + '</span>' +
+      (g.sup.length ? '<span class="sup">' + g.sup.map(p => '<span class="pill">' + esc(p) + '</span>').join('') + '</span>' : '') +
+      (g.why ? '<span class="why">' + esc(g.why) + '</span>' : '') + '</div>';
+  }
+
+  function renderGems() {
     const cur = stageNow();
-    let h = '<div class="card"><h2>How to play it</h2><ul class="plain">' + D.combos.map(c => '<li>' + c + '</li>').join('') + '</ul></div><div class="grid2">';
+    const gl = D.gemList;
+    const got = gl.filter(g => checks[g.id]).length;
+    let h = '<div class="grid2"><div class="card stage now"><span class="badge">Do this now</span><h2>Gems to cut and socket</h2><ul class="plain">' + D.gemNow.map(t => '<li>' + t + '</li>').join('') + '</ul></div>' +
+      '<div class="card"><h2>Your gems right now</h2><div class="setup">' + D.myGems.map(gemCard).join('') + '</div><span class="note">' + esc(D.myGemsNote) + '</span></div></div>';
+    h += '<div class="card"><h2>Every gem to level 10</h2><p class="lede">Where each uncut gem comes from, what to cut, where it goes. <b class="num">' + got + ' of ' + gl.length + '</b> done. Tick them as you go.</p><ul class="checks">' +
+      gl.map(g => {
+        const on = !!checks[g.id];
+        return '<li class="check' + (on ? ' done' : '') + (g.key ? ' key' : '') + '"><input type="checkbox" id="c-' + g.id + '" data-id="' + g.id + '"' + (on ? ' checked' : '') + '>' +
+          '<label class="box" for="c-' + g.id + '" aria-hidden="true"></label><label class="txt" for="c-' + g.id + '">' +
+          (g.opt ? '<span class="opt">Optional</span>' : '') + '<span class="tag">' + esc(g.kind) + '</span> · ' + esc(g.from) + ' → <b>' + esc(g.cut) + '</b>' +
+          '<span class="note">' + esc(g.use) + '</span></label></li>';
+      }).join('') + '</ul></div>';
+    h += '<h2 style="margin-top:6px">Setups by level</h2><div class="grid2">';
     D.stages.forEach(s => {
-      h += '<div class="card stage' + (s.id === cur ? ' now' : '') + '">' + (s.id === cur ? '<span class="badge">You are here</span>' : '') + '<h2>' + esc(s.title) + '</h2><div class="setup">' +
-        s.gems.map(g => '<div class="gem"><span class="sk">' + esc(g.sk) + '</span>' +
-          (g.sup.length ? '<span class="sup">' + g.sup.map(p => '<span class="pill">' + esc(p) + '</span>').join('') + '</span>' : '') +
-          (g.why ? '<span class="why">' + esc(g.why) + '</span>' : '') + '</div>').join('') + '</div></div>';
+      h += '<div class="card stage' + (s.id === cur ? ' now' : '') + '">' + (s.id === cur ? '<span class="badge">You are here</span>' : '') + '<h2>' + esc(s.title) + '</h2><div class="setup">' + s.gems.map(gemCard).join('') + '</div></div>';
     });
-    return h + '</div>';
+    h += '</div><div class="grid2"><div class="card"><h2>How to play it</h2><ul class="plain">' + D.combos.map(c => '<li>' + c + '</li>').join('') + '</ul></div>' +
+      '<div class="card"><h2>Gem basics</h2><ul class="plain">' + D.gemRules.map(c => '<li>' + c + '</li>').join('') + '</ul></div></div>';
+    return h;
   }
 
   function renderTree() {
@@ -824,10 +997,11 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
       '<div class="card"><h2>Guides</h2><ul class="plain">' + D.links.map(l => '<li><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a></li>').join('') + '</ul></div></div></div>';
   }
 
-  const R = {now:renderNow, skills:renderSkills, tree:renderTree, gear:renderGear, tips:renderTips};
+  const R = {now:renderNow, gems:renderGems, skills:renderGems, tree:renderTree, gear:renderGear, tips:renderTips};
 
   function show(id) {
     if (!R[id]) id = 'now';
+    if (id === 'skills') id = 'gems';
     const done = prog();
     document.getElementById('tabs').innerHTML = TABS.map(t =>
       '<button class="tab" role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === id) + '">' + t.label +

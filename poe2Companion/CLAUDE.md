@@ -44,9 +44,10 @@ Mark unknowns `_unknown_` and shaky readings `(?)`. **Never invent mods, numbers
 ## Journal page (artifact)
 
 The player's phone/iPad view: **https://claude.ai/artifact/DyT2CmBvGzVuNTAGusx1T2** (slug `690f59d3-e130-4d6e-8069-5ed2048fee5d`)
-- Source: `companion-page/poe2-journal.html`. All data lives in the `<script type="application/json" id="journal-data">` block: `char` (level, stats, zone), `now` (ordered route steps with stable item IDs), `stages` (gem setups; the "You are here" stage follows `char.level`), `combos`, `spent` + `tree` (passive order), `gear`, `res`, `tips`, `photos`, `links`.
+- Source: `companion-page/poe2-journal.html`. All data lives in the `<script type="application/json" id="journal-data">` block: `char` (level, stats, zone), `now` (ordered route steps with stable item IDs), `gemNow` (what to cut/socket right now), `myGems` (current gems: update from `G` photos), `gemList` (every uncut gem source → cut → socket, checkable IDs `gm..`), `gemRules`, `stages` (gem setups; the "You are here" stage follows `char.level`), `combos`, `spent` + `tree` (passive order), `gear`, `res`, `tips`, `photos`, `links`.
 - **After every photo batch or progress update:** update `journal/*.md` **and** this JSON, then republish with `publish_files` using **this slug** (get the live version with `get_artifact` first, pass it as `base_version`). Never create a new artifact.
 - Keep `now` item IDs stable when a step is unchanged (ticks are stored per ID in the viewer's browser); new steps get new IDs. When the player passes level 10, replace `now` with the next stretch (e.g. Freythorn → Count Geonor → Act 2) and bump `char.target`.
+- **Gems matter most to the player:** keep the Gems tab current (gemNow, myGems, gemList) on every update.
 - Check it at 390px and 820px with Playwright before republishing.
 
 ## Processing photos
