@@ -36,9 +36,18 @@ PoE2 changes a lot between patches, and 1.0 is a big one. Most guides online are
 | `journal/log.md` | Dated log of sessions and what changed. |
 | `journal/tips.md` | Things already explained (league mechanic, crafting methods, 1.0 changes). Check before re-explaining. |
 | `guides/league-1.0.md` | 1.0 + Conquerors of Wraeclast: classes/ascendancies, patch-note highlights, league mechanic, toolkit, sources. |
+| `companion-page/poe2-journal.html` | Source of the journal page artifact (see below). |
 | `guides/starter-picks-1.0.md` | Starter picks for this player with reasoning, leveling notes and guide links. Re-check after a week of poe.ninja data. |
 
 Mark unknowns `_unknown_` and shaky readings `(?)`. **Never invent mods, numbers or gem names.** Ask for a photo.
+
+## Journal page (artifact)
+
+The player's phone/iPad view: **https://claude.ai/artifact/DyT2CmBvGzVuNTAGusx1T2** (slug `690f59d3-e130-4d6e-8069-5ed2048fee5d`)
+- Source: `companion-page/poe2-journal.html`. All data lives in the `<script type="application/json" id="journal-data">` block: `char` (level, stats, zone), `now` (ordered route steps with stable item IDs), `stages` (gem setups; the "You are here" stage follows `char.level`), `combos`, `spent` + `tree` (passive order), `gear`, `res`, `tips`, `photos`, `links`.
+- **After every photo batch or progress update:** update `journal/*.md` **and** this JSON, then republish with `publish_files` using **this slug** (get the live version with `get_artifact` first, pass it as `base_version`). Never create a new artifact.
+- Keep `now` item IDs stable when a step is unchanged (ticks are stored per ID in the viewer's browser); new steps get new IDs. When the player passes level 10, replace `now` with the next stretch (e.g. Freythorn → Count Geonor → Act 2) and bump `char.target`.
+- Check it at 390px and 820px with Playwright before republishing.
 
 ## Processing photos
 

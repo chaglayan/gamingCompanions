@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 Lich journal</title>
+<meta name="claude:search" content="A dark, phone-first companion journal for a Path of Exile 2 Witch leveling as a Lich with Essence Drain and Contagion. It has a ticked step-by-step route for the current level range, skill gem and support setups by level, the passive tree order, gear and resistance targets, and tips. Like a game build guide crossed with a session checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* A necromancer's ledger: ink-violet night, bone text, chaos-lime accent. Single dark theme on purpose. */
+:root{
+  color-scheme:dark;
+  --bg:#141119;--panel:#1d1824;--panel2:#251f2e;--line:#352c41;
+  --ink:#ece6d8;--muted:#a59cb2;
+  --acc:#c4e36a;--acc-soft:rgba(196,227,106,.12);
+  --vio:#9a86b8;--blood:#e0675c;--fire:#ef8a4a;--cold:#76b8f0;--light:#efd35a;--chaos:#c07ad8;
+  --disp:"Cinzel",Georgia,serif;--body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;
+  padding:20px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1080px;margin:0 auto;display:grid;gap:18px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,46px)}
+h2{font-size:22px}h3{font-size:18px}
+a{color:var(--acc)}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+button:focus-visible,a:focus-visible,input:focus-visible+.box{outline:2px solid var(--acc);outline-offset:2px}
+
+header{display:grid;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.where{color:var(--acc);font-weight:600}
+.who{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;color:var(--muted)}
+.who b{color:var(--ink);font-weight:600}
+.lvl{font-family:var(--disp);font-size:20px;color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px;color:var(--muted)}
+.stat b{color:var(--ink);margin-left:5px;font-variant-numeric:tabular-nums}
+.stat.fire b{color:var(--fire)}.stat.cold b{color:var(--cold)}.stat.light b{color:var(--light)}.stat.chaos b{color:var(--chaos)}
+.prog{display:grid;gap:6px}
+.track{height:10px;background:var(--panel2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.track i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.updated{font-size:14px;color:var(--muted)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+.tab{flex:0 0 auto;font:600 15px var(--body);color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 15px;min-height:44px;cursor:pointer}
+.tab[aria-selected=true]{color:var(--bg);background:var(--acc);border-color:var(--acc)}
+.tab .n{margin-left:5px;opacity:.8;font-variant-numeric:tabular-nums}
+
+.panel{display:grid;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.grid2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+.lede{margin:0;color:var(--muted);max-width:68ch}
+.tag{font-size:13px;font-weight:700;color:var(--vio)}
+
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{counter-increment:s}
+.step h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.step h3::before{content:counter(s);font:700 13px var(--body);color:var(--bg);background:var(--vio);border-radius:6px;padding:1px 8px;transform:translateY(-2px)}
+.step.alldone h3::before{background:var(--acc)}
+.step .at{font-size:14px;color:var(--muted)}
+ul.checks{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.check{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;position:relative}
+.check input{position:absolute;opacity:0;width:1px;height:1px}
+.box{width:24px;height:24px;border:2px solid var(--line);border-radius:6px;display:grid;place-items:center;cursor:pointer;background:var(--panel2)}
+.check input:checked+.box{background:var(--acc);border-color:var(--acc)}
+.check input:checked+.box::after{content:"";width:10px;height:6px;border-left:3px solid var(--bg);border-bottom:3px solid var(--bg);transform:rotate(-45deg) translate(1px,-1px)}
+.check.done .txt{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(165,156,178,.6)}
+.check.key .txt b{color:var(--acc)}
+.note{display:block;font-size:14px;color:var(--muted)}
+.opt{font-size:13px;color:var(--vio);font-weight:700;margin-right:4px}
+
+.setup{display:grid;gap:8px}
+.gem{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:10px 12px;background:var(--panel2);border-radius:10px;border:1px solid var(--line)}
+.gem .sk{font-weight:700}
+.gem .sup{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--acc-soft);color:var(--acc);border:1px solid rgba(196,227,106,.3)}
+.gem .why{font-size:14px;color:var(--muted)}
+.stage.now{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.stage .badge{font-size:13px;font-weight:700;color:var(--bg);background:var(--acc);border-radius:6px;padding:1px 8px;justify-self:start}
+
+.tl{display:grid;gap:6px}
+.trow{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 10px;border-radius:8px;background:var(--panel2)}
+.trow .lv{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.trow .d{display:block;font-size:14px;color:var(--muted)}
+.trow.notable .nm{color:var(--acc);font-weight:700}
+.trow.done{opacity:.55}
+.state{font-size:13px;font-weight:700}
+.state.next{color:var(--bg);background:var(--acc);border-radius:6px;padding:1px 8px}
+.state.done{color:var(--acc)}
+
+.slots{display:grid;gap:6px}
+.slot{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;padding:8px 10px;background:var(--panel2);border-radius:8px}
+.slot .sn{color:var(--muted);font-size:14px;font-weight:600}
+.slot .empty{color:var(--muted);font-style:italic}
+.res{display:grid;gap:8px}
+.rrow{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:15px}
+.rbar{height:12px;background:var(--panel2);border-radius:99px;position:relative;border:1px solid var(--line);overflow:hidden}
+.rbar i{position:absolute;inset:0 auto 0 0;border-radius:99px}
+.rbar s{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink);opacity:.6}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:7px}
+code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px;overflow-wrap:anywhere}
+.copy{justify-self:start;font:600 15px var(--body);color:var(--bg);background:var(--acc);border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){.track i{transition:width .3s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="where" id="where"></div>
+    <h1 id="name">PoE2 Lich journal</h1>
+    <div class="who" id="who"></div>
+    <div class="stats" id="stats"></div>
+    <div class="prog"><div class="updated" id="progtxt"></div><div class="track"><i id="progbar"></i></div></div>
+    <div class="updated" id="updated"></div>
+  </header>
+  <nav id="tabs" role="tablist" aria-label="Sections"></nav>
+  <main id="main"></main>
+</div>
+
+<script type="application/json" id="journal-data">
+{
+  "updated": "12 Dec 2026",
+  "char": {
+    "name": "Lich",
+    "nameNote": "name not sent yet",
+    "level": 1,
+    "cls": "Witch",
+    "asc": "Lich (from Act 2)",
+    "build": "Essence Drain + Contagion",
+    "league": "Conquerors of Wraeclast · Softcore trade",
+    "zone": "Act 1",
+    "spot": "The Riverbank",
+    "target": 10,
+    "stats": [["Life","–",""],["Energy shield","–",""],["Mana","–",""],["Spirit","–",""],["Fire","–","fire"],["Cold","–","cold"],["Lightning","–","light"],["Chaos","–","chaos"]]
+  },
+  "now": [
+    {"id":"g1","title":"The Riverbank","at":"Level 1","items":[
+      {"id":"n01","text":"Kill the <b>Bloated Miller</b> and keep his uncut gem.","key":true},
+      {"id":"n02","text":"Fight with <b>Chaos Bolt</b>: it comes from your starting Withered Wand."}
+    ]},
+    {"id":"g2","title":"Town + Clearfell","at":"Level 2","items":[
+      {"id":"n03","text":"Take Renly's quest gem, then loot the <b>Abandoned Stash</b> (Mysterious Campsite) for another."},
+      {"id":"n04","text":"Cut the 3 gems into <b>Skeletal Sniper</b>, <b>Flame Wall</b> and <b>Unearth</b>.","key":true},
+      {"id":"n05","text":"Kill <b>Beira of the Rotten Pack</b>, eat the head: +10% cold res.","note":"Unearth the wolf corpses so she can't use them."},
+      {"id":"n06","text":"Grab the small supply caches in each zone, give them to <b>Varric</b>.","note":"League mechanic: this builds your troops."},
+      {"id":"n07","text":"Watch for boots with <b>10% movement speed</b>; transmute every pair."}
+    ]},
+    {"id":"g3","title":"Mud Burrow","at":"Level 3","items":[
+      {"id":"n08","text":"Kill <b>The Devourer</b>: level-2 uncut gem → <b>Contagion</b>.","key":true},
+      {"id":"n09","text":"Portal to town: Renly's support → <b>Fire Attunement</b> on Skeletal Sniper."}
+    ]},
+    {"id":"g4","title":"The Grelwood","at":"Level 3–5","items":[
+      {"id":"n10","text":"Areagne's Hut: loot the cauldron for <b>Medium flasks</b>, kill Areagne for a support gem."},
+      {"id":"n11","text":"Link <b>Chain I → Chaos Bolt</b> and <b>Zenith I → Contagion</b>.","key":true},
+      {"id":"n12","opt":true,"text":"Brambleghast: level-1 uncut gem."},
+      {"id":"n13","text":"Activate the Tree of Souls waypoint and the Grim Tangle waypoint."}
+    ]},
+    {"id":"g5","title":"The Red Vale","at":"Level 5–6","items":[
+      {"id":"n14","text":"Activate the 3 Rust Altars, kill <b>The Rust King</b>: level-3 uncut → <b>Essence Drain</b>.","key":true},
+      {"id":"n15","text":"Loot every weapon pile: a better wand or focus is likely."},
+      {"id":"n16","text":"Hand the 3 runes to Renly, then do the Tree of Souls step with Una."}
+    ]},
+    {"id":"g6","title":"Level 6: the swap","at":"Open the gem panel (G)","items":[
+      {"id":"n17","text":"<b>Essence Drain</b> + Chain I + Zenith I","key":true},
+      {"id":"n18","text":"<b>Contagion</b> + Rapid Casting I (move Zenith to Essence Drain)"},
+      {"id":"n19","text":"<b>Chaos Bolt</b> + Unleash (move Chain to Essence Drain)"},
+      {"id":"n20","text":"Keep Skeletal Sniper + Fire Attunement and Flame Wall. <b>Unearth</b> comes out."},
+      {"id":"n21","text":"Send Claude a photo of the gem panel."}
+    ]},
+    {"id":"g7","title":"Grim Tangle + Cemetery of the Eternals","at":"Level 6–8","items":[
+      {"id":"n22","opt":true,"text":"The Rotten Druid: support gem."},
+      {"id":"n23","text":"Ancient Ruins sarcophagus: a guaranteed <b>ring</b>."},
+      {"id":"n24","text":"Mausoleum: kill <b>Draven</b>. Tomb: kill <b>Asinia</b>.","note":"Optional: Embattled Trove ambush in the Tomb = support gem."},
+      {"id":"n25","text":"Back in the Cemetery: kill <b>Lachlann of Endless Lament</b>."}
+    ]},
+    {"id":"g8","title":"Hunting Grounds","at":"Level 8–10","items":[
+      {"id":"n26","text":"Kill <b>The Crowbell</b>: +2 passive points.","key":true},
+      {"id":"n27","opt":true,"text":"Dryadic Ritual (support gem), Ritual Site (level-4 uncut gem)."},
+      {"id":"n28","text":"Level 10: <b>Greater Life + Mana flasks</b> (drops, or Una for 80–500 gold)."},
+      {"id":"n29","text":"Send Claude photos: character sheet (C), gems (G), passive tree (P)."}
+    ]}
+  ],
+  "stages": [
+    {"id":"s1","title":"Level 1–2","gems":[
+      {"sk":"Chaos Bolt","sup":[],"why":"From the Withered Wand. Finishes things, stacks Wither."},
+      {"sk":"Flame Wall","sup":[],"why":"Pack clear, and the fuse for Gas Arrow."},
+      {"sk":"Unearth","sup":[],"why":"Pack clear, turns corpses into bone minions."},
+      {"sk":"Skeletal Sniper","sup":[],"why":"Command: Gas Arrow on bosses and rares."}
+    ]},
+    {"id":"s2","title":"Level 3–5","gems":[
+      {"sk":"Chaos Bolt","sup":["Chain I"],"why":""},
+      {"sk":"Contagion","sup":["Zenith I"],"why":"From the Devourer."},
+      {"sk":"Skeletal Sniper","sup":["Fire Attunement"],"why":"Renly's support reward."},
+      {"sk":"Flame Wall","sup":[],"why":""},
+      {"sk":"Unearth","sup":[],"why":""}
+    ]},
+    {"id":"s3","title":"Level 6–14","gems":[
+      {"sk":"Essence Drain","sup":["Chain I","Zenith I"],"why":"Main skill: clear + single target."},
+      {"sk":"Contagion","sup":["Rapid Casting I"],"why":"Cast first: spreads Essence Drain when things die."},
+      {"sk":"Chaos Bolt","sup":["Unleash"],"why":"Boss Wither stacks."},
+      {"sk":"Skeletal Sniper","sup":["Fire Attunement"],"why":"Keep for the Gas Arrow burst."},
+      {"sk":"Flame Wall","sup":[],"why":""}
+    ]},
+    {"id":"s4","title":"End of Act 1","gems":[
+      {"sk":"Essence Drain","sup":["Chain I","Zenith I"],"why":"Bosses: Swift Affliction I instead of Chain I."},
+      {"sk":"Contagion","sup":["Rapid Casting I","Magnified Area I"],"why":""},
+      {"sk":"Chaos Bolt","sup":["Unleash"],"why":""},
+      {"sk":"Withering Presence","sup":["Prolonged Duration I"],"why":"Spirit gem from the Gembloom Skull (Freythorn)."},
+      {"sk":"Skeletal Sniper + Flame Wall","sup":["Fire Attunement"],"why":"Optional by now."}
+    ]}
+  ],
+  "combos": [
+    "<b>Packs (6+):</b> Contagion first, then Essence Drain into the pack. Pull packs together. 1–2 enemies: Essence Drain alone (it chains).",
+    "<b>Bosses (6+):</b> Essence Drain + Contagion → spam Chaos Bolt for Wither (each stack = 5% more DoT taken, up to 10) → re-apply Essence Drain.",
+    "<b>Burst:</b> Flame Wall on the boss, then Command: Gas Arrow. Fire sets off the gas. Gas Arrow got a big 1.0 buff (4 s cooldown).",
+    "<b>Zenith:</b> 30% more damage above 90% mana. Drink the mana flask before a big Essence Drain cast."
+  ],
+  "spent": 0,
+  "tree": [
+    {"n":"1–4","name":"Spell Damage ×4","d":"8–10% spell damage each","notable":false},
+    {"n":"5","name":"Raw Power","d":"20% spell damage, +10 Int","notable":true},
+    {"n":"6","name":"Elemental Damage","d":"","notable":false},
+    {"n":"7","name":"Infused Spell Damage","d":"","notable":false},
+    {"n":"8","name":"Principal Infusion","d":"Infusions last longer, remnants picked up from further away","notable":true},
+    {"n":"9","name":"Infused Spell Damage","d":"","notable":false},
+    {"n":"10","name":"Elemental Damage","d":"","notable":false},
+    {"n":"11–12","name":"+5 Attribute ×2","d":"One Strength (Fire Attunement), one Dexterity (Chain I)","notable":false},
+    {"n":"13–15","name":"Spell Damage ×3","d":"","notable":false},
+    {"n":"16","name":"Potent Incantation","d":"30% spell damage, 5% less cast speed","notable":true},
+    {"n":"17+","name":"Chaos Damage and Duration ×3 → Lingering Horror","d":"Then Eldritch Empowerment + energy shield: Melding, Dampening Shield, Void","notable":false}
+  ],
+  "gear": [
+    ["Weapon","","Withered Wand: +1 chaos or spell skills, spell/chaos damage"],
+    ["Off-hand","","Focus: +1 spell skills (item level 10+) or spell damage"],
+    ["Helmet","","Energy shield"],
+    ["Body","","Energy shield (biggest ES slot)"],
+    ["Gloves","",""],
+    ["Boots","","10% movement speed first"],
+    ["Belt","",""],
+    ["Amulet","","Attribute amulet is fine"],
+    ["Ring 1","","Ruby ring around level 8"],
+    ["Ring 2","","Sapphire ring from level 12 (cold res)"],
+    ["Flasks","","Medium at 4, Greater at 10"],
+    ["Charms","","Stone charm (stops stun-locks)"]
+  ],
+  "res": [["Fire",null,"var(--fire)"],["Cold",10,"var(--cold)"],["Lightning",null,"var(--light)"],["Chaos",null,"var(--chaos)"]],
+  "resNote": "Cold 10% assumes you've eaten Beira's head. Aim for 30–40% cold before Count Geonor at the end of Act 1.",
+  "regex": "\"\\d+% i.+mov|d Spell D|os D|ell s|Lif|m En|red w\"",
+  "lookFor": [
+    "Paste the regex below into every vendor's search box: it lights up movement speed, spell/chaos damage, +skill levels, life, energy shield and Withered Wands.",
+    "Transmute and augment white Withered Wands, foci and boots.",
+    "Trade league: don't spend Exalted, Chaos or Divine orbs on leveling gear."
+  ],
+  "tips": [
+    "Early Essence Drain is a bit weaker in 1.0 than last league; it scales harder later. The Flame Wall + Gas Arrow combo carries Act 1 bosses.",
+    "Ascendancy comes in Act 2: first pick is <b>Eldritch Empowerment</b> (30% more spell damage, costs a bit of ES per cast). Start wearing ES gear before then.",
+    "Level 25: put a Chiming Staff in weapon set 2 for Sigil of Power.",
+    "Act 1 end: take the Sapphire charm from Finn for Count Geonor."
+  ],
+  "photos": [
+    "Character sheet (C): life, ES, mana, spirit, resistances",
+    "Skill gems (G): all skills and supports",
+    "Passive tree (P): zoomed so node names are readable",
+    "Any item you're unsure about (hold Alt for mod details)"
+  ],
+  "links": [
+    ["Maxroll leveling planner (havoc, 1.0)","https://maxroll.gg/poe2/planner/0638i0g5"],
+    ["Maxroll ED Lich leveling guide (text still 0.5)","https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide"],
+    ["Maxroll 1.0 league start leveling guide","https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide"],
+    ["DEADRABB1T ED Contagion Lich (Mobalytics)","https://mobalytics.gg/poe-2/builds/ed-contagion-lich-deadrabb1t"],
+    ["1.0 patch notes (Maxroll)","https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes"]
+  ]
+}
+</script>
+
+<script>
+{
+  const D = JSON.parse(document.getElementById('journal-data').textContent);
+  const KEY = 'poe2journal-checks', TKEY = 'poe2journal-tab';
+  let checks = {};
+  try { checks = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { checks = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(checks)); } catch (e) {} };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  const C = D.char;
+
+  document.getElementById('where').textContent = C.zone + ' · ' + C.spot;
+  document.getElementById('name').textContent = C.name;
+  document.getElementById('who').innerHTML =
+    '<span class="lvl">Level ' + esc(C.level) + '</span>' +
+    '<span><b>' + esc(C.cls) + '</b> → ' + esc(C.asc) + '</span>' +
+    '<span>' + esc(C.build) + '</span><span>' + esc(C.league) + '</span>';
+  document.getElementById('stats').innerHTML = C.stats.map(s => '<span class="stat ' + esc(s[2]) + '">' + esc(s[0]) + '<b>' + esc(s[1]) + '</b></span>').join('');
+  document.getElementById('updated').textContent = 'Updated by Claude: ' + D.updated + (C.nameNote ? ' · ' + C.nameNote : '');
+
+  const allItems = D.now.flatMap(g => g.items);
+  function prog() {
+    const done = allItems.filter(i => checks[i.id]).length;
+    document.getElementById('progtxt').textContent = 'Level ' + C.level + ' → ' + C.target + ': ' + done + ' of ' + allItems.length + ' steps done';
+    document.getElementById('progbar').style.width = Math.round(done / allItems.length * 100) + '%';
+    return done;
+  }
+
+  const TABS = [
+    {id:'now', label:'Now'},
+    {id:'skills', label:'Skills'},
+    {id:'tree', label:'Passive tree'},
+    {id:'gear', label:'Gear'},
+    {id:'tips', label:'Tips & links'}
+  ];
+
+  function renderNow() {
+    let h = '<p class="lede">Your route to level ' + esc(C.target) + ', in order. Tick things off as you go (ticks stay on this device). <span class="opt">Optional</span> steps can be skipped.</p><div class="steps">';
+    D.now.forEach(g => {
+      const all = g.items.every(i => checks[i.id]);
+      h += '<div class="card step' + (all ? ' alldone' : '') + '"><h3>' + esc(g.title) + '</h3><div class="at">' + esc(g.at) + '</div><ul class="checks">';
+      g.items.forEach(it => {
+        const on = !!checks[it.id];
+        h += '<li class="check' + (on ? ' done' : '') + (it.key ? ' key' : '') + '"><input type="checkbox" id="c-' + it.id + '" data-id="' + it.id + '"' + (on ? ' checked' : '') + '>' +
+          '<label class="box" for="c-' + it.id + '" aria-hidden="true"></label><label class="txt" for="c-' + it.id + '">' +
+          (it.opt ? '<span class="opt">Optional</span>' : '') + it.text + (it.note ? '<span class="note">' + esc(it.note) + '</span>' : '') + '</label></li>';
+      });
+      h += '</ul></div>';
+    });
+    return h + '</div>';
+  }
+
+  function stageNow() {
+    const l = C.level;
+    return l < 3 ? 's1' : l < 6 ? 's2' : 's3';
+  }
+
+  function renderSkills() {
+    const cur = stageNow();
+    let h = '<div class="card"><h2>How to play it</h2><ul class="plain">' + D.combos.map(c => '<li>' + c + '</li>').join('') + '</ul></div><div class="grid2">';
+    D.stages.forEach(s => {
+      h += '<div class="card stage' + (s.id === cur ? ' now' : '') + '">' + (s.id === cur ? '<span class="badge">You are here</span>' : '') + '<h2>' + esc(s.title) + '</h2><div class="setup">' +
+        s.gems.map(g => '<div class="gem"><span class="sk">' + esc(g.sk) + '</span>' +
+          (g.sup.length ? '<span class="sup">' + g.sup.map(p => '<span class="pill">' + esc(p) + '</span>').join('') + '</span>' : '') +
+          (g.why ? '<span class="why">' + esc(g.why) + '</span>' : '') + '</div>').join('') + '</div></div>';
+    });
+    return h + '</div>';
+  }
+
+  function renderTree() {
+    const spent = D.spent;
+    let count = 0;
+    let h = '<div class="card"><h2>Passive points, in order</h2><p class="lede">Spent so far: <b class="num">' + esc(spent) + '</b>. About 11–13 points by level 10 (levels + Crowbell). Small 1.0 value changes are possible: the in-game tooltip wins.</p><div class="tl">';
+    D.tree.forEach(t => {
+      const span = t.n.includes('–') ? (t.n.split('–').map(Number).reduce((a, b) => b - a + 1)) : 1;
+      const start = count + 1; count += t.n.includes('+') ? 0 : span;
+      const st = t.n.includes('+') ? '' : (count <= spent ? 'done' : (start === spent + 1 || (start <= spent + 1 && count > spent)) ? 'next' : '');
+      h += '<div class="trow' + (t.notable ? ' notable' : '') + (st === 'done' ? ' done' : '') + '"><span class="lv">' + esc(t.n) + '</span><span><span class="nm">' + esc(t.name) + '</span>' + (t.d ? '<span class="d">' + esc(t.d) + '</span>' : '') + '</span><span class="state ' + st + '">' + ({done:'Done', next:'Next'}[st] || '') + '</span></div>';
+    });
+    return h + '</div></div>';
+  }
+
+  function renderGear() {
+    let h = '<div class="grid2"><div class="card"><h2>Gear by slot</h2><div class="slots">' +
+      D.gear.map(g => '<div class="slot"><span class="sn">' + esc(g[0]) + '</span><span>' + (g[1] ? '<b>' + esc(g[1]) + '</b>' : '<span class="empty">Not sent yet</span>') + (g[2] ? '<span class="note">Want: ' + esc(g[2]) + '</span>' : '') + '</span></div>').join('') +
+      '</div></div><div style="display:grid;gap:16px"><div class="card"><h2>Resistances</h2><div class="res">' +
+      D.res.map(r => '<div class="rrow"><span>' + esc(r[0]) + '</span><span class="rbar"><i style="width:' + (r[1] == null ? 0 : Math.min(100, Math.max(0, r[1]) / 75 * 100)) + '%;background:' + r[2] + '"></i><s style="left:' + (40 / 75 * 100) + '%"></s></span><span class="num">' + (r[1] == null ? '–' : esc(r[1]) + '%') + '</span></div>').join('') +
+      '</div><span class="note">Bar ends at the 75% cap; the tick marks 40%. ' + esc(D.resNote) + '</span></div>' +
+      '<div class="card"><h2>What to look for</h2><ul class="plain">' + D.lookFor.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' +
+      '<code id="rx">' + esc(D.regex) + '</code><button class="copy" id="copyrx" type="button">Copy vendor regex</button></div></div></div>';
+    return h;
+  }
+
+  function renderTips() {
+    return '<div class="grid2"><div class="card"><h2>Remember</h2><ul class="plain">' + D.tips.map(t => '<li>' + t + '</li>').join('') + '</ul></div>' +
+      '<div style="display:grid;gap:16px"><div class="card"><h2>Photos to send Claude</h2><ul class="plain">' + D.photos.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' +
+      '<div class="card"><h2>Guides</h2><ul class="plain">' + D.links.map(l => '<li><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a></li>').join('') + '</ul></div></div></div>';
+  }
+
+  const R = {now:renderNow, skills:renderSkills, tree:renderTree, gear:renderGear, tips:renderTips};
+
+  function show(id) {
+    if (!R[id]) id = 'now';
+    const done = prog();
+    document.getElementById('tabs').innerHTML = TABS.map(t =>
+      '<button class="tab" role="tab" data-tab="' + t.id + '" aria-selected="' + (t.id === id) + '">' + t.label +
+      (t.id === 'now' ? '<span class="n">' + done + '/' + allItems.length + '</span>' : '') + '</button>').join('');
+    document.getElementById('main').innerHTML = '<section class="panel" role="tabpanel">' + R[id]() + '</section>';
+    try { localStorage.setItem(TKEY, id); } catch (e) {}
+  }
+
+  let cur = 'now';
+  try { cur = localStorage.getItem(TKEY) || 'now'; } catch (e) {}
+  if (R[location.hash.slice(1)]) cur = location.hash.slice(1);
+
+  document.getElementById('tabs').addEventListener('click', e => {
+    const b = e.target.closest('.tab'); if (!b) return;
+    cur = b.dataset.tab; show(cur);
+  });
+  document.getElementById('main').addEventListener('change', e => {
+    const i = e.target; if (!i.dataset || !i.dataset.id) return;
+    if (i.checked) checks[i.dataset.id] = 1; else delete checks[i.dataset.id];
+    save();
+    const li = i.closest('.check'); li.classList.toggle('done', i.checked);
+    const card = i.closest('.step');
+    card.classList.toggle('alldone', [...card.querySelectorAll('input')].every(x => x.checked));
+    const done = prog();
+    const n = document.querySelector('.tab[data-tab=now] .n'); if (n) n.textContent = done + '/' + allItems.length;
+  });
+  document.getElementById('main').addEventListener('click', e => {
+    if (e.target.id !== 'copyrx') return;
+    const b = e.target;
+    navigator.clipboard.writeText(D.regex).then(() => { b.textContent = 'Copied'; }, () => { b.textContent = 'Copy failed: long-press the code above'; });
+  });
+  window.addEventListener('hashchange', () => { if (R[location.hash.slice(1)]) { cur = location.hash.slice(1); show(cur); } });
+  show(cur);
+}
+</script>
+</body>
+</html>

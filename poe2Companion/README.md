@@ -2,6 +2,8 @@
 
 My Path of Exile 2 companion. First league here: **1.0 + Conquerors of Wraeclast (11 Dec 2026)**. Claude helps pick a starter, tracks my character and build, and plans each session.
 
+**Journal page (phone/iPad):** https://claude.ai/artifact/DyT2CmBvGzVuNTAGusx1T2
+
 Start with [`journal/overview.md`](journal/overview.md). League info and launch checklist: [`guides/league-1.0.md`](guides/league-1.0.md).
 
 ## How to use it (from the phone)
