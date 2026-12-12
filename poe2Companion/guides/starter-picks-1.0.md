@@ -13,6 +13,13 @@
 - Shadow: Infiltrator is the most-played ascendancy on poe.ninja. Ventrua dropped Infiltrator for **Chayula Monk traps** ("playable, not OP; most bosses need two Freezes").
 - **Master at Arms** surprised: 3rd on poe.ninja day 1, tied 1st in Hardcore with Infernalist.
 
+## Day-2 update (12 Dec, later)
+- **Lich:** ED Contagion still in OutputLag's top-3 starters (with Crossbow Tactician, Trap Infiltrator); Fubgun "recommends wholeheartedly", Nova Gaming put it #1. Only 1.1% of the SC speed ladder (slow build), 6.4% of HC. Fine for a calm pace. Guides: DEADRABB1T (Mobalytics), ronarray has a version too.
+- **Knight:** 7.4% of the SSF top 1000, nothing in SC. Day-2 Duelist feedback: **Cyclone feels convoluted and Stances weaker than previews; Charged Slash clears the campaign better.** Level on Charged Slash.
+- **Master at Arms:** leads SSF (17.7%): extra weapon sets use whatever drops. P4wnyhof's 2-button bleed Cyclone, ronarray's Cyclone + Worldcutter.
+- **Infiltrator:** traps hit very hard in campaign; plan a level-52 respec for **Cluster Trap + Weaver's Trap**. Nerf risk is high.
+- **Assassin:** 5.4% SSF; least tested Shadow option.
+
 ## TL;DR
 | | Build | Why it fits you |
 |---|---|---|

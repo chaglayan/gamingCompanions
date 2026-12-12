@@ -56,6 +56,24 @@
 - Day-1 poe.ninja (7,354 SC chars, unascended counted as base class): Duelist 9.3%, **Infiltrator 8.7%**, **Master at Arms 7.8%**, Shadow 6.6%, Deadeye 5.7%, Acolyte of Chayula 5.6%, Infernalist 5.4%, Tactician 5.0%. Top-1000 ladder (fast levelers): Deadeye 18%, Martial Artist 12–14%, Tactician 9%.
 - Other 1.0 bits: **6 charm slots** (was 3), Bleed damage doubled, Forgemaster's Bench (quality cap 50%), 22 campaign league battles.
 
+## Class status, day 2 (12 Dec, ~22 h after launch)
+> Official top-1000 ladders at 11:39 ET 12 Dec (via OutputLag). Ladder = fastest levelers, ascendancy only (not skill). 🟢 strong / 🟡 mixed / 🔴 struggling.
+
+| Class | Status | Notes |
+|---|---|---|
+| Monk | 🟢 | **Martial Artist 18.2% SC** (#1, trade racer; 1.9% SSF). **Acolyte of Chayula** 7.2% SC, 10.1% SSF, most SSF top-100 chars; poison bow + trap/dagger Chayula variants. |
+| Mercenary | 🟢 | **Gemling 14.6% SC** (#2; weak in SSF/HC). Tactician only 3.9% (below hype); Stormblast Bolts spread wider than previews. |
+| Ranger | 🟢 | **Deadeye 9.9% SC** (#3), on all ladders. Lightning Arrow ≈ Ice Shot (Fubgun). Shroud temporarily can't kill/inflict ailments since 12 Dec 03:03 ET (reported by OutputLag, "temporary"). |
+| Warrior | 🟢 | **Warbringer 6.3% SC**, most chars in SC top 100 (14). Titan ~5% everywhere, Boneshatter Titan = safest SSF/HC. Smith 7.7% HC. Bug fix: Hulking Form no longer boosts campaign bonuses. |
+| Shadow | 🟢⚠️ | **Infiltrator** 5.9% SC, **13.1% SSF** (#2). Traps "hit very hard" in campaign (Palsteron); **Weaver's Trap** (lvl 52 meta gem, throws all socketed traps). Most hyped = likeliest nerf ("pre-nerfed"). **Assassin** 5.4% SSF, less tested; Fubgun left it unrated. |
+| Huntress | 🟢 | Spirit Walker 5.9% SC; top HC character is a Spirit Walker. Spell-casting tamed beasts nerfed, melee beasts fine. |
+| Witch | 🟡 | **Infernalist #1 in HC (12.7%)** (minion army). **Lich** 1.1% SC / 6.4% HC: slow-and-safe ED Contagion. Plants Lich unproven in 1.0. Blood Mage: little data. |
+| Duelist | 🟡 | **Master at Arms #1 SSF (17.7%)**, 9.6% HC, but **1.0% SC**. Cyclone feedback rough (convoluted, Stance bonuses lower than previews; **Charged Slash clears the campaign better**). **Knight 7.4% SSF**; Fubgun: Knight C tier. Fix: Manifold Master can be unallocated again. |
+| Druid | 🟡 | Oracle <1.5% on all ladders; Entwined Realities radius looks ~30% smaller than PoB (unconfirmed). Plant Oracle campaign "very, very reliable" (Fubgun). |
+| Sorceress | 🟡/🔴 | Stormweaver 1.2% SC, Fubgun B. **Orb of Storms** under investigation (no fix yet). Djinn Disciple hurt by Muster/Archon changes. |
+
+**Hotfix watch:** Infiltrator traps / Lord's Labyrinth, Stormblast Bolts + Galvanic Rounds, Chayula weapon-swap tricks, Orb of Storms, Shroud restore. GGG posts fixes on its "full release live updates" page.
+
 ## League: Conquerors of Wraeclast
 - **Campaign:** 70+ points of interest to recruit troops, 20+ battles (up to 1,000 v 1,000). You place troops in rows and fight at the front; kill their strongest units. Every battle boss drops a Treasury key.
 - **Endgame:** build a **stronghold** for one of 3 factions (Karui / Ezomyte / Maraketh), 20+ buildings each. Up to **3 commanders** run maps for you with troops + Waystones (like Settlers shipping).
