@@ -46,5 +46,5 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Using Maxroll havoc's leveling planner for now. Endgame guide: DEADRABB1T (Mobalytics)? Paste the link when ready.
+- **Which guide?** Earlier plan named DEADRABB1T (Mobalytics); I switched leveling to Maxroll havoc because Mobalytics returns 403 to me. Player asked (12 Dec) if we should follow DEADRABB1T: offered (a) keep Maxroll to the end of the campaign, DEADRABB1T for endgame, or (b) follow DEADRABB1T now from his screenshots. Awaiting answer.
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)
