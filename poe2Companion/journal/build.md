@@ -54,22 +54,25 @@ Supports need a bit of Str (Fire Attunement) and Dex (Chain I): that's what the 
 - **Zenith:** 30% more damage above 90% mana. Top up with the mana flask before big ED casts.
 - 1.0 note: early ED is a bit weaker than in 0.5 (scales harder later), so the Sniper/Flame Wall combo carries Act 1 bosses.
 
-### Passive tree, first 16 points (in order)
+### Passive tree, first 23 points (in order, 1.0 Witch names)
 | # | Node | What |
 |---|---|---|
-| 1–4 | Spell Damage ×4 | 8–10% spell damage each |
-| 5 | **Raw Power** | 20% spell damage, +10 Int |
-| 6 | Elemental Damage | |
-| 7 | Infused Spell Damage | |
-| 8 | **Principal Infusion** | infusion duration, remnant pickup range |
-| 9 | Infused Spell Damage | |
-| 10 | Elemental Damage | |
-| 11–12 | +5 Attribute ×2 | **Str** + **Dex** (for the supports) |
-| 13–15 | Spell Damage ×3 | |
-| 16 | **Potent Incantation** | 30% spell damage, 5% less cast speed |
-- About 11–13 points by level 10 (9 from levels + Crowbell, Lute soon after).
-- After that: Chaos Damage and Duration ×3 → **Lingering Horror**, then **Eldritch Empowerment** + ES nodes → Melding → Dampening Shield → Void.
-- Node names from PoB's 0.5 tree data matched to the 1.0 planner's node IDs. Small value changes in 1.0 possible: trust the in-game tooltip / the planner.
+| 1–4 | Spell and Minion Damage ×4 | 8–10% spell + minion damage each |
+| 5 | **Raw Destruction** | 16% spell, minions 16% damage, +10 Int |
+| 6 | Spell and Minion Damage | 8% + 8% |
+| 7 | Chaos Damage | 10% |
+| 8 | **Entropy** | 20% chaos damage, 18% skill effect duration |
+| 9 | Chaos Damage | 10% |
+| 10 | Spell and Minion Damage | 8% + 8% |
+| 11–12 | +5 Attribute ×2 | **Str** + **Dex** |
+| 13–15 | Spell Damage ×3 | 10% each |
+| 16 | **Potent Incantation** | 30% spell damage, 5% reduced cast speed |
+| 17–19 | +5 Attribute ×3 | as needed |
+| 20–22 | Chaos Damage and Duration ×3 | 7% chaos, 5% duration |
+| 23 | **Lingering Horror** | 29% chaos damage, 15% duration |
+- Then: Energy Shield → **Eldritch Empowerment** → ES recharge ×3 → ES ×2 → **Melding** → **Mana Blessing**, **Dampening Shield** → Chaos Damage ×3 → **Void** → **Whispers of Doom**.
+- Source: Maxroll planner node IDs resolved with **poe2db's 1.0 tree** (`poe2db.tw/data/passive-skill-tree/1.0/data_us.json`) + the **Witch class overrides** (`classes[Witch].overridePairs` → `skillOverrides`). In 1.0 the Witch gets her own versions of shared Witch/Sorceress nodes (e.g. Raw Power → Raw Destruction, Principal Infusion → Entropy). Path checked as connected.
+- First version (12 Dec) used 0.5 names by mistake; player caught it.
 
 ### Gear to 10
 - **Boots: 10% movement speed** ASAP (transmute + augment every pair of boots).

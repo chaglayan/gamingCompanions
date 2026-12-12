@@ -16,7 +16,7 @@
 |---|---|
 | Name | _not created yet_ |
 | Class / Ascendancy | **Witch → Lich, ED + Contagion** (chosen 12 Dec). Infiltrator / Shadow later as the experiment |
-| Level | low (_unknown_), in **Clearfell** (12 Dec). Plan to lvl 10 in `build.md` |
+| Level | ~6 (5 passive points spent, 12 Dec). Plan to lvl 10 in `build.md` |
 | Campaign / Atlas | – |
 | Currency | – |
 

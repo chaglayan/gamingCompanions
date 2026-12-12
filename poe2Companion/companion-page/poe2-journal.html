@@ -128,7 +128,7 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
  "char": {
   "name": "Lich",
   "nameNote": "name not sent yet",
-  "level": 1,
+  "level": 6,
   "cls": "Witch",
   "asc": "Lich (from Act 2)",
   "build": "Essence Drain + Contagion",
@@ -565,72 +565,90 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
   "<b>Burst:</b> Flame Wall on the boss, then Command: Gas Arrow. Fire sets off the gas. Gas Arrow got a big 1.0 buff (4 s cooldown).",
   "<b>Zenith:</b> 30% more damage above 90% mana. Drink the mana flask before a big Essence Drain cast."
  ],
- "spent": 0,
+ "spent": 5,
  "tree": [
   {
    "n": "1–4",
-   "name": "Spell Damage ×4",
-   "d": "8–10% spell damage each",
+   "name": "Spell and Minion Damage ×4",
+   "d": "8–10% increased spell + minion damage each",
    "notable": false
   },
   {
    "n": "5",
-   "name": "Raw Power",
-   "d": "20% spell damage, +10 Int",
+   "name": "Raw Destruction",
+   "d": "16% spell damage, minions 16% damage, +10 Int",
    "notable": true
   },
   {
    "n": "6",
-   "name": "Elemental Damage",
-   "d": "",
+   "name": "Spell and Minion Damage",
+   "d": "8% spell + 8% minion damage",
    "notable": false
   },
   {
    "n": "7",
-   "name": "Infused Spell Damage",
-   "d": "",
+   "name": "Chaos Damage",
+   "d": "10% chaos damage",
    "notable": false
   },
   {
    "n": "8",
-   "name": "Principal Infusion",
-   "d": "Infusions last longer, remnants picked up from further away",
+   "name": "Entropy",
+   "d": "20% chaos damage, 18% skill effect duration",
    "notable": true
   },
   {
    "n": "9",
-   "name": "Infused Spell Damage",
-   "d": "",
+   "name": "Chaos Damage",
+   "d": "10% chaos damage",
    "notable": false
   },
   {
    "n": "10",
-   "name": "Elemental Damage",
-   "d": "",
+   "name": "Spell and Minion Damage",
+   "d": "8% spell + 8% minion damage",
    "notable": false
   },
   {
    "n": "11–12",
    "name": "+5 Attribute ×2",
-   "d": "One Strength (Fire Attunement), one Dexterity (Chain I)",
+   "d": "One Strength, one Dexterity (Chain I needs Dex)",
    "notable": false
   },
   {
    "n": "13–15",
    "name": "Spell Damage ×3",
-   "d": "",
+   "d": "10% spell damage each",
    "notable": false
   },
   {
    "n": "16",
    "name": "Potent Incantation",
-   "d": "30% spell damage, 5% less cast speed",
+   "d": "30% spell damage, 5% reduced cast speed",
    "notable": true
   },
   {
-   "n": "17+",
-   "name": "Chaos Damage and Duration ×3 → Lingering Horror",
-   "d": "Then Eldritch Empowerment + energy shield: Melding, Dampening Shield, Void",
+   "n": "17–19",
+   "name": "+5 Attribute ×3",
+   "d": "Pick what your gear and gems need",
+   "notable": false
+  },
+  {
+   "n": "20–22",
+   "name": "Chaos Damage and Duration ×3",
+   "d": "7% chaos damage, 5% skill effect duration each",
+   "notable": false
+  },
+  {
+   "n": "23",
+   "name": "Lingering Horror",
+   "d": "29% chaos damage, 15% skill effect duration",
+   "notable": true
+  },
+  {
+   "n": "24+",
+   "name": "Then: Energy Shield → Eldritch Empowerment",
+   "d": "Then ES recharge nodes → Melding → Mana Blessing, Dampening Shield → Void, Whispers of Doom",
    "notable": false
   }
  ],
@@ -1010,7 +1028,7 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
   function renderTree() {
     const spent = D.spent;
     let count = 0;
-    let h = '<div class="card"><h2>Passive points, in order</h2><p class="lede">Spent so far: <b class="num">' + esc(spent) + '</b>. About 11–13 points by level 10 (levels + Crowbell). Small 1.0 value changes are possible: the in-game tooltip wins.</p><div class="tl">';
+    let h = '<div class="card"><h2>Passive points, in order</h2><p class="lede">Spent so far: <b class="num">' + esc(spent) + '</b>. Names checked against the 1.0 Witch tree (12 Dec). About 11–13 points by level 10 (levels + Crowbell).</p><div class="tl">';
     D.tree.forEach(t => {
       const span = t.n.includes('–') ? (t.n.split('–').map(Number).reduce((a, b) => b - a + 1)) : 1;
       const start = count + 1; count += t.n.includes('+') ? 0 : span;
