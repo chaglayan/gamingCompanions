@@ -9,10 +9,21 @@
 |---|---|
 | Guide | **DEADRABB1T [1.0] ED Contagion Lich League Starter** (Mobalytics; "updated throughout the league"). Also has a video guide, loot filters (his Discord), an Infernalist variant |
 | Why this guide | Best 1.0-updated ED Lich guide found. Maxroll's havoc ED Lich is **still 0.5.5** (checked 13 Dec) |
-| Planner link | _player to paste (Mobalytics URL)_ |
+| Planner link | https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit |
 | Variants in the guide | Act 1 · Act 2 · Act 3 · Act 4–Endgame · Early Endgame (T1→T15 maps) · Endgame full life · Endgame low life |
 | Playstyle | Contagion a pack → Essence Drain → move on. Bosses: Despair + Dark Effigy (+ Bonestorm on weapon set 2 while leveling, Soul Extraction later) |
 | Defence | ES stacking (10K+ ES planned). Soulless Form + Atziri's Disdain + Heavy Buffer + Eternal Life ≈ **25% damage mitigation** "out of the gate" |
+
+## Current gems: Chiggui (photo, 13 Dec, Act 1 / Red Vale area (?))
+Support capacity: Str 0/1 · Dex 1/4 · Int 2/7
+| Skill | Lvl | Tooltip DPS | Supports |
+|---|---|---|---|
+| Unearth | 2 | 14 | – (2 empty) |
+| Contagion | 2 | – | 1 blue/Int support (Unleash (?)), 1 empty |
+| Flame Wall | 2 | 17 | – (2 empty) |
+| Essence Drain | 3 | 41 | 1 green/Dex (Chain I or Swift Affliction I (?)) + 1 blue/Int (?), 0 empty of 2 |
+Unused: **uncut skill gems lvl 3 + lvl 2**, **2 uncut support gems**.
+Plan for them: lvl 3 → **Volcano** (boss skill until Bonestorm) · lvl 2 → **Entangle** (clear with Contagion) · supports → fill the guide's Act 1 list (Swift Affliction I + Chain I on ED, Unleash + Magnified Area I on Contagion, Burgeon I on Volcano).
 
 ## Player's own deviations
 - **Cut Flame Wall** with the lvl-2 uncut skill gem (guide uses that gem for **Entangle**). Fine: use Flame Wall as early clear/zone, cut Entangle from the next uncut skill gem; Volcano still comes free from Clearfell.
@@ -111,7 +122,7 @@ Same as Act 3, plus:
 ## Passive tree
 - **Leveling: damage first** → Potent Incantation, Lingering Horror, Void, Dark Entries. Then, once gear has ES: **Melding, Heavy Buffer** and every "% increased max ES" node.
 - Weapon-set points: set 1 → chaos spell nodes, set 2 → Bonestorm nodes.
-- Grab a **Strength** node early in Act 1 (or Str on gear): the guide needs it for two Str/Int hybrid spells (names blank in the copied text; likely Unearth/Bonestorm (?)).
+- Grab a **Strength** node early in Act 1 (or Str on gear): the guide needs it for two Str/Int hybrid spells (names blank in the copied text; in the Act 1 section, so most likely **Volcano + Entangle** (?); check the gem's requirement tooltip).
 - Exact tree: in the guide's planner tabs.
 
 ## Ascendancy order (DEADRABB1T 1.0)

@@ -14,10 +14,10 @@
 ## Character
 | | |
 |---|---|
-| Name | _unknown, ask_ |
+| Name | **Chiggui** |
 | Class / Ascendancy | **Witch → Lich** (confirmed 13 Dec): DEADRABB1T [1.0] ED + Contagion Lich. Infiltrator / Shadow = later experiment |
 | Level | _unknown_ (early) |
-| Campaign / Atlas | Act 1 (cut Flame Wall from the lvl-2 uncut gem) |
+| Campaign / Atlas | Act 1, has Essence Drain (Rust King done (?)); gems: Unearth 2, Contagion 2, Flame Wall 2, ED 3 |
 | Currency | – |
 
 ## Player preferences
@@ -46,6 +46,5 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Character name + level? Gems (`G`) photo when convenient.
-- Paste the DEADRABB1T Mobalytics link into `build.md`.
+- Character level? Which supports are on ED / Contagion (names)?
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)
