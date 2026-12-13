@@ -1,51 +1,163 @@
 # Build
 
-> **12 Dec (latest): leaning to start the Witch (ED + Contagion Lich), then try Infiltrator / Shadow as the experiment.** Not confirmed yet. Both plans below: Lich first, Infiltrator second. Reasoning: `../guides/starter-picks-1.0.md`.
-> Status: **plan only**: character not created / no photos yet. Numbers below are from pre-launch plans + PoE2DB gem data; check in-game tooltips.
+> **13 Dec: CONFIRMED: Witch → Lich, following DEADRABB1T's [1.0] ED Contagion Lich guide** (Mobalytics). Character started (Act 1). Infiltrator / Shadow = later experiment (Plan B, kept below).
+> Transcribed from the player's screenshots of the guide (13 Dec). Gem names/supports as shown; `(?)` = cut off or unclear. Tooltips beat this file.
 
-# Plan A: ED + Contagion Lich (Witch)
+# Plan A (ACTIVE): ED + Contagion Lich (Witch)
 
 | | |
 |---|---|
-| Guide | **DEADRABB1T [1.0] ED Contagion Lich League Starter** (Mobalytics, updated 11 Dec): leveling, early mapping, low-life and full-life endgame |
-| Reference | Maxroll Essence Drain Lich (+ leveling guide) by havoc: **still 0.5.5** (4 Sep), so use it for ideas, not numbers |
-| Planner link | _player to paste_ |
-| Playstyle | Contagion on a pack → Essence Drain → move on, let it tick. Bosses: stack debuffs, Despair, Dark Effigy, later Soul Extraction |
-| Defence | Energy Shield. Endgame: **low life** + Eternal Life + Soulless Form |
+| Guide | **DEADRABB1T [1.0] ED Contagion Lich League Starter** (Mobalytics; "updated throughout the league"). Also has a video guide, loot filters (his Discord), an Infernalist variant |
+| Why this guide | Best 1.0-updated ED Lich guide found. Maxroll's havoc ED Lich is **still 0.5.5** (checked 13 Dec) |
+| Planner link | _player to paste (Mobalytics URL)_ |
+| Variants in the guide | Act 1 · Act 2 · Act 3 · Act 4–Endgame · Early Endgame (T1→T15 maps) · Endgame full life · Endgame low life |
+| Playstyle | Contagion a pack → Essence Drain → move on. Bosses: Despair + Dark Effigy (+ Bonestorm on weapon set 2 while leveling, Soul Extraction later) |
+| Defence | ES stacking (10K+ ES planned). Soulless Form + Atziri's Disdain + Heavy Buffer + Eternal Life ≈ **25% damage mitigation** "out of the gate" |
 
-## Skills
-| Skill | Role |
+## Player's own deviations
+- **Cut Flame Wall** with the lvl-2 uncut skill gem (guide uses that gem for **Entangle**). Fine: use Flame Wall as early clear/zone, cut Entangle from the next uncut skill gem; Volcano still comes free from Clearfell.
+
+## Gem pickup order (campaign)
+| Gem | Where |
 |---|---|
-| Essence Drain | Main single target + DoT source (supports in 0.5.5: Chain, Zenith, Swift Affliction for bosses) |
-| Contagion | Spreads Essence Drain's DoT on death (1.0: only *poison* spread nerfed; also applies **Decay**) |
-| Soul Extraction (new) | Consumes Decay for a big burst: endgame boss button |
-| Despair | Curse: −chaos res |
-| Dark Effigy | Totem firing at DoT'd enemies (1.0: **70% cheaper mana**) |
-| Blasphemy + Temporal Chains | Mid-campaign: slows everything near you, DoTs last longer |
-| Ravenous Swarm | Persistent buff, poisons for single target (bug where it turned itself off fixed 11 Dec) |
-| Convalescence | Persistent: instant ES recharge window |
-| Sigil of Power | From a Chiming Staff in weapon set 2 (lvl 25+ caster vendors) |
-| Early: Unearth, Volcano / Entangle | Before Essence Drain (DEADRABB1T: Contagion + Entangle clear, Volcano single target in Act 1) |
+| Unearth | Beach (start) |
+| Contagion | Renly quest |
+| Volcano | Lvl 1 uncut skill gem, Mysterious Campsite in Clearfell |
+| Entangle | Lvl 2 uncut skill gem, league mechanic in the Red Vale (_player used it on Flame Wall_) |
+| Essence Drain | Lvl 3 uncut skill gem, Rust King in the Red Vale |
+| Ravenous Swarm **or** Withering Presence | Spirit gem, Freythorn |
+| Bonestorm | Lvl 5 uncut skill gem, Leitis quest |
+| Dark Effigy | Lvl 9 uncut skill gem, Sandswept Marsh (Act 3). Use from **char lvl 31** |
+| Despair | Act 3 (with Dark Effigy) |
+| Blasphemy | Spirit gem, Bog Witch (Act 3) → socket **Temporal Chains** |
 
-Spirit: Blasphemy, then Convalescence + Ravenous Swarm need about +50 Spirit total from amulet + body armour.
+**Bonus gear from camps:** Act 2 camp in Vastiri Outskirts = guaranteed lvl-2 support gem · Act 2 Mastodon Badlands = Lesser Jeweller's Orb (→ Bonestorm; a second one → Chain II on ED) · Act 3 camp in Sandswept Marsh = Lesser Jeweller's Orb.
 
-## Ascendancy order (0.5.5 Maxroll; check DEADRABB1T 1.0)
-1. **Eldritch Empowerment**: spells deal 30% more damage, each cast sacrifices 5% of max ES
-2. **Soulless Form**: mana regen from max Life; 10% of damage bypasses ES
-3. **Eternal Life**: can't lose Life while you have ES → with Soulless Form ≈ 10% less damage taken; enables low life (Execute III, Tecrod's Gaze)
-4. **Crystalline Phylactery**: extra jewel socket with double values (spells cost 50% more mana with 0 ES)
-- Other nodes: Necromantic Conduit / Blackened Heart (Unholy Might, 30% of damage as extra chaos, scales with mana), Price of Power, Incessant Cacophony (+1 curse, infinite duration), Rupture the Soul (kills explode).
-- **Abyssal Lich** later: bring Kulemak's Invitation to the Well of Souls, beat the Vessel of Kulemak → some nodes change (e.g. Price of Power → Steward of Kulemak).
+**Wither on bosses:** if you have a Withered Wand, keep using its **Chaos Bolt** (Withering Touch + Rapid Casting I on it).
+
+## Gem setups by stage
+Support colour/attribute capacity shown in guide: Act 1 Str 0 / Dex 15 / Int 25, Act 2 Int 30. Spirit 30 while leveling.
+
+### Act 1
+| Skill | Supports |
+|---|---|
+| Unearth | – |
+| Contagion | Unleash, Magnified Area I |
+| Entangle | – |
+| Volcano | Burgeon I |
+| Essence Drain | Swift Affliction I, Chain I |
+| Ravenous Swarm (30 Spirit) | Corrosion *(or Withering Presence + Prolonged Duration I)* |
+| Bonestorm | Burgeon I, Zenith I *(alt: Multishot I + Brutality I, or Zenith I / Rapid Casting I = faster, less damage per shot)* |
+
+Support order: Unleash → Contagion, Swift Affliction I → ED, Chain I → ED, Magnified Area I → Contagion, Corrosion → Swarm, Burgeon I → Bonestorm, Zenith I → Bonestorm.
+Level priority: **ED > Contagion > Bonestorm.**
+
+### Act 2 (weapon-set split starts once you have all 8 weapon-set points)
+| Skill | Set | Supports |
+|---|---|---|
+| Essence Drain | 1 | Swift Affliction II, Chain II, Zenith I |
+| Contagion | 1 | Unleash, Magnified Area I |
+| Bonestorm | 2 | Zenith I, Burgeon I, Considered Casting |
+| Ravenous Swarm | – | Corrosion |
+| Unearth | 2 | – |
+
+- **Set 1 = chaos spells** (ED, Contagion), **Set 2 = physical spells** (Bonestorm, Unearth). Best case: set 1 weapon with +chaos spell levels, set 2 weapon with +physical spell levels. Weapon-set passive points follow the same split.
+- Level priority: ED > Bonestorm > Contagion. Quality: Bonestorm > ED.
+
+### Act 3
+| Skill | Set | Supports |
+|---|---|---|
+| Essence Drain | 1 | Swift Affliction II, Zenith II, Chain II |
+| Contagion | 1 | Unleash, Magnified Area II, Chaotic Freeze |
+| Dark Effigy | 1 | Overabundance I, Urgent Totems I, Controlled Destruction |
+| Blasphemy | – | Temporal Chains, Magnified Area II, Ritualistic Curse |
+| Despair | 1 | Heightened Curse, Decaying Hex |
+| Bonestorm | 2 | Zenith II, Considered Casting, Burgeon I |
+| Unearth | – | – |
+
+- Level priority: ED > Dark Effigy > Bonestorm > Despair > Blasphemy > Temporal Chains > Contagion. Keep supports at the right tier.
+
+### Act 4 → endgame
+Same as Act 3, plus:
+- ED adds **Considered Casting**; Bonestorm → **Burgeon II**.
+- **Soul Extraction**: Swift Affliction II, Acrimony, Considered Casting, Burgeon II.
+
+### Early endgame (T1 → T15 maps)
+| Skill | Supports |
+|---|---|
+| Essence Drain | Chain II, Swift Affliction II, Rapid Casting II, Intense Agony, Chaos Mastery |
+| Contagion | Unleash, Rapid Casting II, Magnified Area II, Chaotic Freeze |
+| Dark Effigy | Overabundance II, Urgent Totems II, Rapid Casting III, Concentrated Area, Controlled Destruction |
+| Blasphemy | Temporal Chains, Slow Potency, Ritualistic Curse, Magnified Area II |
+| Despair | Heightened Curse, Cursed Ground |
+| Withering Presence (30 Spirit) | Prolonged Duration II, Clarity I |
+| Soul Extraction | Swift Affliction II, Considered Casting, Acrimony, _(?) cut off_ |
+| Sigil of Power | Magnified Area II, Prolonged Duration II |
+
+### High-investment endgame (screenshot; probably the **low-life** tab (?): has Execute III)
+| Skill | Supports |
+|---|---|
+| Essence Drain | Chain II, Chaos Mastery, Zenith II, Swift Affliction II, Sione's Temper |
+| Dark Effigy | Overabundance II, Execute III, Controlled Destruction, Urgent Totems II, Extraction |
+| Contagion | Unleash, Rapid Casting II, Chaotic Freeze, Magnified Area II, Arcane Surge |
+| Despair (set 2) | Cursed Ground, Heightened Curse |
+| Blasphemy | Temporal Chains, Slow Potency, Ritualistic Curse, Magnified Area II |
+| Withering Presence (30) | Prolonged Duration II, Clarity I |
+| Ravenous Swarm (30) | Poison II, Escalating Poison, _(?)_ |
+| Convalescence (30) | Prolonged Duration II, Cooldown Recovery II (?), _(?)_ |
+
+→ Needs **90+ Spirit** (Blasphemy on top).
+
+## Passive tree
+- **Leveling: damage first** → Potent Incantation, Lingering Horror, Void, Dark Entries. Then, once gear has ES: **Melding, Heavy Buffer** and every "% increased max ES" node.
+- Weapon-set points: set 1 → chaos spell nodes, set 2 → Bonestorm nodes.
+- Grab a **Strength** node early in Act 1 (or Str on gear): the guide needs it for two Str/Int hybrid spells (names blank in the copied text; likely Unearth/Bonestorm (?)).
+- Exact tree: in the guide's planner tabs.
+
+## Ascendancy order (DEADRABB1T 1.0)
+1. **Soulless Form** (Act 2, first trial)
+2. **Eternal Life** (Act 3, second trial): even better with **Atziri's Disdain** early + Heavy Buffer
+3. **Whispers of Doom**
+4. **Eldritch Empowerment**: *only once you can sustain the ES cost*
+5. **Crystalline Phylactery**
+- Later option: **Abyssal Lich** (Kulemak's Invitation → Vessel of Kulemak) changes some nodes.
 
 ## Gear
-- Campaign: wands / focus / amulet with **+ levels to Chaos / Spell / Projectile skills** (wands cap at +3 all-spell in 1.0). Vendors + gambling.
-- Maps: big ES, capped res, **a jewel with "Recover % of max Mana on Kill"** (mana sustain is the weak spot).
-- Low life: get **Atziri's Disdain** after Eternal Life. Drop life in the hideout first; *Eternal Life stops Life recovery*. Mask of the Stitched Demon temporarily disables ES to heal back up.
-- Aspirational (0.5.5 list): corrupted Atziri's Disdain, Headhunter, Spirit of the Stag, Ingenuity belt, Snakepit (+1 chain).
+**Every act:** +Chaos / +All spell skill levels > spell / chaos damage > **max life** (key early) > resistances > armour / ES (armour good in campaign, ES later). Cast speed on wand / focus / amulet / rings is a bonus. Check vendors constantly (+levels, movement speed boots).
+- Act 1 res focus: **cold** (Act 1 end boss). Act 2: **lightning**.
+- **Vendor regex** (life, move speed, +skill levels): `\d+% i.+mov|^\+.*ills$|\d.+m life`
 
-## Lich alternatives (same ascendancy)
-- **Minion Army Lich** (Maxroll, Helm Breaker, 1.0-tagged, 12 Dec, still "being updated"): Raging Spirits, Arsonists, Vaal Guard Spectres after Act 3, Eternal Life + ES + block.
-- **Plants Lich**: unproven in 1.0 (lost Blindside, Branching Fissures, Malignant Growth Blind).
+**Weapon breakpoints (item level = zone/char level):**
+| ilvl | Staff | Wand |
+|---|---|---|
+| 18 | +2 chaos spells | +2 to a single element (guide also says "first +2 chaos on a wand" here (?), it contradicts itself) |
+| 20 | – | Focus can roll **+1 all spell skills** (wand + focus ≈ staff) |
+| 25 | +3 chaos spells | +2 chaos spells |
+| 28 | +2 all spell skills | – |
+| 36 (Act 3) | +4 chaos spells | +3 chaos spells |
+- Act 2: check **Shambrin** (Ardura Caravan) every level from 18–20; stock partly refreshes on level-up.
+- Transmute + Augment white wands / Gelid / Chiming / Ashen staves at ilvl 18+ / 25+; low-ilvl mod pool is small so +skills hit often.
+
+**Endgame:** high ES bases, +chaos spell levels, chaos/spell damage, cast speed. **Cap all res incl. chaos.**
+- **Full life:** cast speed from Mental Alacrity + Spiral into Mania (no Final Barrage / Quick Response).
+- **Low life:** Visage of Ayah + **Lifetap** to stay < 30% life → Final Barrage; Execute III, Tecrod's Gaze; optional Wondertrap (+50% rarity on low life).
+
+## Quest reward choices
+| Act | Where | Pick |
+|---|---|---|
+| 2 | Valley of the Titans, Medallion | 30% inc. charm charges + **+1 charm slot** |
+| 3 | Venom Crypts, Venom Draught | 25% inc. stun threshold |
+| 4 | Whakapanu Island, Great White One | +30% global Armour / Evasion / ES |
+| 4 | Halls of the Dead: Tawhoa / Tasalio / Ngamahu | +5% lightning / cold / fire res |
+| 4 | Abandoned Prison, Goddess of Justice | 30% inc. mana recovery from flasks |
+| 4 | Halls of the Dead, Tribal Medicine | not specified (2 choices) |
+- Act 4 + interlude rewards can be swapped any time: **life flask recovery first, mana later**; interludes **res first, movement speed later**.
+
+## League mechanic rewards worth doing in the campaign
+Act 1: Cemetery of the Forsaken (Regal Orb), Tomb of the Consort (amulet), Manor Ramparts (lvl-5 skill gem), Ogham Manor (Alchemy Orb) · Act 2: Buried Shrines (Lesser Jeweller's), Valley of the Titans (random unique) · Act 4: Ngakanu (Greater Jeweller's).
+
+## Lich alternatives (same char)
+- Minion Army Lich (Maxroll, 1.0, "being updated"). Plants Lich: unproven in 1.0.
 
 ---
 

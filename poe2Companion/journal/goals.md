@@ -7,15 +7,17 @@
 - [ ] Open the chosen Mobalytics guide on the phone/2nd screen; save the link in `build.md`.
 - [ ] Pre-download (~150 GB), update FilterBlade loot filter + PoB.
 
-## Campaign (Acts 1–6)
-- [ ] Pick a planner (Fubgun Mobalytics or Palsteron Maxroll); follow `build.md` leveling table.
-- [ ] Carry a dagger (Shroud, Ethereal Knives need one) + trap weapon.
-- [ ] Act 2: full-craft the lvl-16 trap base; ascend → **Expert Planning**.
-- [ ] Act 2: first ascension (Lich).
-- [ ] Lvl 52: respec for Cluster Trap + Weaver's Trap.
+## Campaign (Acts 1–6): Lich plan (`build.md` Plan A)
+- [x] Confirm starter: **Witch → Lich, DEADRABB1T guide** (13 Dec).
+- [ ] Act 1: grab a **Str** node or Str gear early; Volcano from Clearfell campsite; next uncut skill gem → **Entangle** (lvl 2 went to Flame Wall); ED from Rust King.
+- [ ] Act 1 league spots: Cemetery of the Forsaken (Regal), Tomb of the Consort (amulet), Manor Ramparts (lvl-5 gem), Ogham Manor (Alch).
+- [ ] Act 1 end boss: stack **cold res**.
+- [ ] Act 2: 1st trial → **Soulless Form**; Jeweller's from Mastodon Badlands → Bonestorm; split weapon sets (chaos set 1, Bonestorm set 2); check Shambrin at lvl 18–20 / 25 for +chaos wands/staves; lightning res.
+- [ ] Act 3: Dark Effigy + Despair (lvl 31), Blasphemy + Temporal Chains; 2nd trial → **Eternal Life**; look for **Atziri's Disdain**.
+- [ ] Act 4+: Soul Extraction; quest rewards: life flask recovery now, mana later.
 - [ ] Resists after each act; recruit troops at league points of interest.
 
 ## Endgame
 - Comfy mapping + stronghold / commanders first.
-- ~18 Dec: check poe.ninja for Infiltrator trees and gear.
+- ~18 Dec: check poe.ninja for Lich trees and gear (+ Infiltrator for the later experiment).
 - Later: pinnacle bosses (incl. league boss Severa).

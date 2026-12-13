@@ -13,7 +13,10 @@
 - Shadow: Infiltrator is the most-played ascendancy on poe.ninja. Ventrua dropped Infiltrator for **Chayula Monk traps** ("playable, not OP; most bosses need two Freezes").
 - **Master at Arms** surprised: 3rd on poe.ninja day 1, tied 1st in Hardcore with Infernalist.
 
-## Latest (12 Dec, evening): player leaning to **start Witch (ED Contagion Lich), experiment with Infiltrator / Shadow later**
+## ✅ Chosen (13 Dec): **Witch → ED Contagion Lich, DEADRABB1T [1.0] guide**
+- Player transcribed the guide into `../journal/build.md` (Plan A). Maxroll's ED Lich guide still 0.5.5, so DEADRABB1T is the best 1.0 source.
+
+## Earlier (12 Dec, evening): player leaning to **start Witch (ED Contagion Lich), experiment with Infiltrator / Shadow later**
 - Full Lich plan added to `../journal/build.md` (Plan A). Infiltrator plan kept as Plan B.
 - Caveat: alts usually stall, so the first character is likely the endgame one.
 

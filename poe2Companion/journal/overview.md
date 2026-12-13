@@ -14,10 +14,10 @@
 ## Character
 | | |
 |---|---|
-| Name | _not created yet_ |
-| Class / Ascendancy | _undecided_. **Leaning (12 Dec, latest): start Witch: ED + Contagion Lich**, then experiment with Infiltrator / Shadow. Not confirmed. See `../guides/starter-picks-1.0.md` |
-| Level | – |
-| Campaign / Atlas | – |
+| Name | _unknown, ask_ |
+| Class / Ascendancy | **Witch → Lich** (confirmed 13 Dec): DEADRABB1T [1.0] ED + Contagion Lich. Infiltrator / Shadow = later experiment |
+| Level | _unknown_ (early) |
+| Campaign / Atlas | Act 1 (cut Flame Wall from the lvl-2 uncut gem) |
 | Currency | – |
 
 ## Player preferences
@@ -46,6 +46,6 @@
 | 0.5 | Sorceress, **Disciple of Varashta** | Guide build |
 
 ## Open questions for the player
-- Started playing yet? Which character? (ask 12 Dec)
-- Which planner: Fubgun (Mobalytics) or Palsteron (Maxroll)? Paste the link.
+- Character name + level? Gems (`G`) photo when convenient.
+- Paste the DEADRABB1T Mobalytics link into `build.md`.
 - Story spoilers for Acts 5–6: none, or don't care? (ask at launch)
